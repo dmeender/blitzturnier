@@ -35,25 +35,103 @@
     .ceremony{position:relative;isolation:isolate;text-align:center;padding:clamp(12px,2vw,28px) 0 34px}.ceremony-kicker{color:var(--lime);font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:clamp(.8rem,1.3vw,1.1rem)}.ceremony h2{color:var(--text-light);font-size:clamp(2rem,4.7vw,5rem);margin:8px 0}.ceremony-lead{color:#c4d6ca;font-size:clamp(.95rem,1.6vw,1.35rem);margin:0 auto 28px;max-width:700px}.ceremony-list{max-width:820px;margin:12px auto 26px;display:grid;gap:8px}.ceremony-list-row{display:grid;grid-template-columns:3.5em minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:#1b272b;border:1px solid #3e5652;border-radius:12px;padding:12px 17px;font-size:clamp(.9rem,1.5vw,1.25rem)}.ceremony-list-row b{color:var(--lime)}.ceremony-list-row strong{overflow-wrap:anywhere}.ceremony-list-row span{color:#c5d6c9;font-weight:750}.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,1.5vw,22px);align-items:end;max-width:1050px;margin:32px auto 0}.podium-slot{min-width:0}.podium-person{min-height:clamp(110px,13vw,160px);display:flex;flex-direction:column;justify-content:end;align-items:center;gap:5px;padding:10px 4px}.podium-person strong{font-size:clamp(.88rem,2vw,2rem);line-height:1.13;overflow-wrap:anywhere}.podium-person span{color:#c4d6c9;font-weight:750;font-size:clamp(.7rem,1.2vw,1rem)}.podium-person.covered{opacity:.55}.podium-block{display:grid;place-items:center;border:1px solid #57715b;border-bottom:5px solid #070c09;border-radius:13px 13px 2px 2px;background:linear-gradient(155deg,#334b37,#1a2a21);font-size:clamp(2.4rem,6vw,6rem);font-weight:950;color:var(--lime);text-shadow:0 3px 20px #0008}.podium-slot[data-rank="1"] .podium-block{height:clamp(130px,24vw,280px);background:linear-gradient(150deg,#4b6736,#223721)}.podium-slot[data-rank="2"] .podium-block{height:clamp(100px,18vw,220px);color:#e1ece3}.podium-slot[data-rank="3"] .podium-block{height:clamp(80px,13vw,170px);color:#e9b18b}.podium-slot.new-reveal .podium-person{animation:podium-rise .7s ease-out both}@keyframes podium-rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}.ceremony-help{color:#a9bea9;margin:25px 0 0;font-size:.86rem}.confetti-layer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:40}.confetti-piece{position:absolute;top:-30px;width:9px;height:17px;background:var(--lime);opacity:0;animation:confetti-fall var(--fall,2.8s) ease-in var(--delay,0s) forwards}@keyframes confetti-fall{0%{opacity:0;transform:translate(0,-20px) rotate(0)}12%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translate(var(--drift,0px),105vh) rotate(var(--turn,720deg))}}@media(max-width:600px){.ceremony-list-row{grid-template-columns:2.5em minmax(0,1fr);gap:5px}.ceremony-list-row span{grid-column:2}.podium-person{min-height:125px}.podium-person span{font-size:.68rem}.ceremony-help{font-size:.75rem}}@media(prefers-reduced-motion:reduce){.podium-slot.new-reveal .podium-person{animation:none}.confetti-piece{display:none;animation:none}}
     .groups-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}.groups-heading h3{margin-bottom:3px}.groups-badge{background:#294129;border:1px solid #587b45;color:var(--lime);padding:6px 10px;border-radius:999px;font-size:.72rem;font-weight:850;white-space:nowrap}.groups-summary{margin:17px 0;padding:13px 15px;border-left:4px solid var(--lime);border-radius:8px;background:#24372c;color:#e5f2e4;font-weight:750}.groups-options{display:flex;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:18px}.groups-options .field{margin:0;max-width:180px}.groups-options .check{min-height:44px}.group-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:13px;margin:18px 0}.group-card{background:#132024;border:1px solid #44604f;border-radius:15px;overflow:hidden}.group-card-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 15px;background:#263a2e;border-bottom:1px solid #44604f}.group-card-head strong{color:var(--lime);font-size:1.04rem}.group-card-head span{font-size:.77rem;color:#c4d6c9;font-weight:800}.group-card-list{padding:7px}.group-member{display:grid;grid-template-columns:minmax(0,1fr) 92px;align-items:center;gap:8px;padding:7px 8px;border-radius:8px}.group-member:nth-child(even){background:#1c2b2c}.group-member label{overflow-wrap:anywhere;font-weight:750;line-height:1.25}.group-member select{min-height:37px;padding:6px 8px;font-size:.83rem}.group-card-empty{padding:16px;color:#a7beb2;font-size:.85rem}@media(max-width:600px){.group-cards{grid-template-columns:1fr}.group-member{grid-template-columns:minmax(0,1fr) 105px}}
     .setup-steps{display:grid;gap:12px;margin-bottom:16px}.setup-step{margin:0;scroll-margin-top:85px}.setup-step.current{border-color:#82b747;box-shadow:0 0 0 2px #b8f04a33,0 12px 28px #00000030}.step-heading{display:flex;align-items:flex-start;gap:12px;margin:-3px -3px 17px;padding:3px;border-radius:10px;cursor:pointer;outline-offset:3px}.step-heading:focus-visible{outline:3px solid var(--lime)}.step-heading>div{flex:1;min-width:0}.step-heading h3{margin:1px 0 3px;font-size:1.16rem}.step-heading p{margin:0;color:#b5c8be;font-size:.84rem}.step-number{flex:none;display:grid;place-items:center;width:37px;height:37px;border-radius:10px;background:#324e34;color:var(--lime);font-weight:900}.setup-step.done .step-number{background:var(--lime);color:#182612}.step-status{align-self:center;color:#b7c9bd;font-size:.76rem;font-weight:800;white-space:nowrap}.setup-step.done .step-status{color:var(--lime)}.step-action{align-self:center;color:var(--lime);font-size:.77rem;font-weight:850;white-space:nowrap}.step-heading:after{content:'⌄';color:var(--lime);font-size:1.25rem;font-weight:900;line-height:1}.setup-step.collapsed>.step-heading{margin-bottom:-3px}.setup-step.collapsed>.step-heading:after{transform:rotate(-90deg)}.setup-step.collapsed>:not(.step-heading){display:none!important}.setup-next{margin-top:16px}.data-tools{margin-top:18px}.data-tools summary{cursor:pointer}@media(max-width:600px){.step-heading{flex-wrap:wrap}.step-heading>div{min-width:calc(100% - 65px)}.step-status{margin-left:49px}.step-action{margin-left:auto}}
-  </style>
+  .phone-only{display:none}
+#scoreSheet{padding:0;background:var(--surface);color:var(--text-light);border:1px solid var(--line-dark);border-radius:20px 20px 0 0;margin:auto auto 0;width:min(100%,680px);max-width:100%;max-height:93dvh;overscroll-behavior:contain}
+#scoreSheet::backdrop{background:#030908bf}
+body:has(#scoreSheet[open]){overflow:hidden}
+#scoreSheet .match{margin:0;border:0}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;padding:10px 14px}
+#scoreSheet .board-grid{grid-template-columns:repeat(var(--sets),minmax(0,1fr));gap:7px}
+#scoreSheet .board-grid>span:first-child{display:none}
+#scoreSheet .board-name{grid-column:1/-1;font-size:1rem;margin-top:6px}
+#scoreSheet .board-score{height:88px}
+#scoreSheet .score-steps{width:40px}
+#scoreSheet .board-score input{font-size:1.55rem}
+#scoreSheet .match-actions{padding-bottom:max(12px,env(safe-area-inset-bottom))}
+#scoreSheet .match-actions .primary,#scoreSheet [data-next-score]{width:100%}
+#scoreSheet .leading{color:var(--lime)}
+@media screen and (max-width:720px){
+ body:not(.hall-mode) .phone-only{display:block}
+ .wrap{padding:0 12px calc(155px + env(safe-area-inset-bottom))}
+ .hero{padding:12px 16px}
+ .hero small,.hero p,.wrap>.nav,#roundIntro,#roundView>h2,.footer{display:none}
+ .hero h1{font-size:1.24rem;margin:0;overflow-wrap:anywhere}
+ .hero .save,#phoneMeta{margin-top:4px;font-size:.8rem;color:var(--muted-light)}
+ #phoneDock{position:fixed;inset:auto 0 0;z-index:10;background:#111b1efc;border-top:1px solid var(--line-dark);padding:7px 8px calc(6px + env(safe-area-inset-bottom))}
+ #phoneDock nav{display:flex}
+ #phoneDock nav button{flex:1;min-width:0;background:none;color:#b5c8be;border:none;padding:5px 0;font-size:.76rem;font-weight:750}
+ #phoneDock nav button.active{color:var(--lime);background:#26382d;border-radius:10px}
+ #phoneDock nav span{display:block;font-size:1.25rem;line-height:1.2}
+ #phoneAction{width:100%;margin-bottom:6px;min-height:46px}
+ #roundContent>.grid,#roundContent .round-title small,#roundContent #nextRound,#roundContent #completeRound,#roundContent #finishTournament:disabled,#roundContent:has(#nextRound:disabled) #finishTournament{display:none}
+ #roundContent .toolbar:empty{display:none}
+ .court-row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;text-align:left;background:var(--surface);color:var(--text-light);border:1px solid var(--line-dark);border-radius:13px;margin:8px 0;padding:12px 10px}
+ .court-row strong{overflow-wrap:anywhere;line-height:1.45}
+ .court-row b,.court-row small{color:#ffd27b;font-weight:800;font-size:.85rem}
+ .court-row.scored b,.court-row.scored small{color:var(--lime)}
+ .court-row small{text-align:right;max-width:6em}
+ #courtProgress{width:100%;accent-color:var(--lime);height:9px}
+ .person{flex-wrap:wrap}.person strong{min-width:55%}
+ .setup-step,.setup-steps,.view{min-width:0}
+ #roundContent .round-title{margin:12px 0}
+ #roundContent .round-title h3{font-size:1.05rem}
+ #roundContent .timer-bar{padding:9px}
+ #roundContent .timer-bar [data-timer$=":start"]{display:none}
+ #setupView:has(#startStep.current) #startRound:not(:disabled){display:none}
+ #phoneAction[hidden]{display:none}
+ #scoreSheet .board-grid .board-score{min-width:0}
+ #scoreSheet .match-actions{margin-bottom:0}
+ .setup-steps{grid-template-columns:minmax(0,1fr)}
+ .setup-step{scroll-margin-top:10px}
+ #moreView .data-tools{margin-top:12px}
+}
+.entry,.people-details{margin:10px 0;border-bottom:1px solid var(--line-dark);padding-bottom:8px}
+.entry summary,.people-details summary,.group-card summary{cursor:pointer;overflow-wrap:anywhere;padding:12px 6px}
+.entry select,.entry textarea{margin:6px 0}
+.group-card.uneven{border-color:#ffb65c}
+.uneven .group-card-head strong{color:#ffca88}
+.group-cards{align-items:start}
+#scoreToast{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#26382d;color:var(--lime);padding:8px 12px;border:1px solid #67904f;border-radius:12px;z-index:20;width:max-content;max-width:95vw}
+#undoScore{margin-left:8px}
+@media screen and (max-width:720px){
+ #rankingContent{display:none}
+ #compactRanks{padding:9px}
+ .rankLine,.entry summary.rankLine{display:grid;grid-template-columns:2em minmax(0,1fr) 3em 2em 4.7em;gap:3px;align-items:center;text-align:right;font-size:.81rem;padding:10px 0}
+ .rankLine>:nth-child(2){text-align:left;overflow-wrap:anywhere}
+ .rankLine b{color:var(--lime)}
+ #scoreToast{bottom:calc(120px + env(safe-area-inset-bottom));font-size:.84rem}
+ .remoteControls .primary{order:-1;width:100%;min-height:62px;font-size:1.1rem}
+ #roundContent:has(.remotePanel)>:not(.remotePanel){display:none}
+ #tourProgress:not(:empty){padding:10px 0;color:var(--lime)}
+}
+</style>
 </head>
 <body>
-  <header class="hero"><small>Badminton · Turnierleitung</small><h1>Blitzturnier</h1><p>Aufstellen, spielen, Ergebnisse eintragen – die Tabelle rechnet mit.</p><div class="save" id="saveStatus"></div></header>
+  <header class="hero"><small>Badminton · Turnierleitung</small><h1>Blitzturnier</h1><div id="phoneMeta" class="phone-only"></div><p>Aufstellen, spielen, Ergebnisse eintragen – die Tabelle rechnet mit.</p><div class="save" id="saveStatus"></div></header>
   <main class="wrap">
     <nav class="nav" aria-label="Bereiche"><button type="button" data-view="setupView" class="active">Vorbereitung</button><button type="button" data-view="roundView">Spielrunde</button><button type="button" data-view="rankingView">Tabelle</button><button type="button" data-view="historyView">Verlauf</button></nav>
     <section class="view active" id="setupView">
       <h2>Vorbereitung</h2><p class="sub">Schritt für Schritt zum ersten Spiel. Öffne eine Kachel, prüfe die Angaben und gehe dann weiter.</p>
       <div class="setup-steps"><section class="panel setup-step" id="rulesStep"><div class="step-heading" role="button" tabindex="0" aria-expanded="true"><span class="step-number">1</span><div><h3>Turnier festlegen</h3><p>Name, Felder, Turnierform und Spielmodus</p></div><span class="step-status" id="rulesStatus"></span><span class="step-action">Einklappen</span></div><div class="field"><label for="tournamentName">Turniername</label><input id="tournamentName" maxlength="80" placeholder="z. B. Freitags-Blitzturnier"></div><div class="field"><label for="courts">Verfügbare Felder</label><input id="courts" type="number" min="1" max="30" value="2"></div><div class="field"><label for="format">Turnierform</label><select id="format"><option value="single">Einzel · jeder gegen jeden</option><option value="fixed">Feste Doppel · jedes Team gegen jedes</option><option value="partner">Wechselnde Doppel · jeder mit jedem</option><option value="opponent">Wechselnde Doppel · jeder gegen jeden</option></select></div><div class="field"><label for="structure">Turniermodus</label><select id="structure"><option value="league">Jeder gegen jeden</option><option value="groups">Gruppenphase mit Endrunde</option></select></div><div class="field"><label for="scoring">Spielmodus</label><select id="scoring"><option value="standard">Standard · zwei Gewinnsätze bis 21</option><option value="short">Kurz · ein Satz bis 11</option></select></div><p class="hint" id="formatHint"></p><button class="btn primary setup-next" id="saveSettings" type="button">Speichern und weiter zu Schritt 2 →</button><p class="hint">Turnierform, Turniermodus und Spielmodus werden mit der ersten Auslosung festgelegt. Die Feldzahl bleibt änderbar.</p></section>
-      <section class="panel setup-step collapsed" id="peopleStep"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number">2</span><div><h3>Teilnehmende eintragen</h3><p>Namen hinzufügen und verwalten</p></div><span class="step-status" id="peopleStatus"></span><span class="step-action">Öffnen</span></div><div class="field"><label for="nameInput">Name</label><input id="nameInput" maxlength="80" placeholder="Vor- und Nachname"></div><div class="row"><button class="btn primary" id="addPerson" type="button">Person hinzufügen</button></div><p class="hint">Bei festen Doppeln anschließend die Teams zuordnen.</p><details class="people-details"><summary id="peopleSummary">Teilnehmende anzeigen</summary><div class="people" id="peopleList" style="margin-top:15px"></div></details><button class="btn primary setup-next" id="nextPeopleStep" type="button">Weiter →</button></section>
+      <section class="panel setup-step collapsed" id="peopleStep"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number">2</span><div><h3>Teilnehmende eintragen</h3><p>Namen hinzufügen und verwalten</p></div><span class="step-status" id="peopleStatus"></span><span class="step-action">Öffnen</span></div><div class="field"><label for="nameInput">Name</label><input id="nameInput" maxlength="80" placeholder="Vor- und Nachname"></div><div class="row"><button class="btn primary" id="addPerson" type="button">Person hinzufügen</button></div><p class="hint">Für feste Doppel ist eine gerade Anzahl aktiver Personen erforderlich.</p><details class="entry"><summary>Namensliste einfügen</summary>
+<textarea id="bulkNames" aria-label="Ein Name pro Zeile" placeholder="Ein Name pro Zeile"></textarea>
+<button class="btn" id="addList">Liste übernehmen</button><span id="listResult" role="status"></span></details>
+<details class="people-details"><summary id="peopleSummary">Teilnehmende anzeigen</summary><input type="search" id="findPerson" placeholder="Person suchen" aria-label="Person suchen"><div class="people" id="peopleList" style="margin-top:15px"></div></details><button class="btn primary setup-next" id="nextPeopleStep" type="button">Weiter →</button></section>
       <section class="panel setup-step hidden" id="teamsPanel"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number">3</span><div><h3>Feste Doppel bilden</h3><p>Partner zu Teams zusammenstellen</p></div><span class="step-status" id="teamsStatus"></span><span class="step-action">Öffnen</span></div><p class="hint">Jede aktive Person darf genau einem Team angehören. Du kannst Teams vor der ersten Auslosung neu zusammenstellen.</p><div id="teamsList"></div><div class="row"><button class="btn" id="addTeam" type="button">Team hinzufügen</button></div><button class="btn primary setup-next" id="nextTeamsStep" type="button">Weiter →</button></section>
-      <section class="panel setup-step hidden" id="groupsPanel"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number" id="groupsNumber">3</span><div><h3>Gruppen einteilen</h3><p>Vorschlag prüfen und bei Bedarf anpassen</p></div><span class="step-status" id="groupsStatus"></span><span class="step-action">Öffnen</span></div><div class="groups-heading"><div><h3>Gruppenphase</h3><p class="hint">Vorschlag prüfen und Teilnehmende bei Bedarf verschieben.</p></div><span class="groups-badge">Automatische Einteilung</span></div><p id="groupSuggestion" class="groups-summary"></p><div class="groups-options"><div class="field"><label for="groupCount">Anzahl der Gruppen</label><input id="groupCount" type="number" min="2" max="16" value="2"></div><label class="check"><input id="thirdPlace" type="checkbox"> Spiel um Platz 3</label></div><div id="groupAssignments" class="group-cards"></div><p class="hint">Die Einteilung bleibt bis zur ersten Auslosung änderbar. Gruppensieger qualifizieren sich zuerst; weitere Plätze gehen nach Siegen, Satz- und Punktdifferenz je Spiel an die besten übrigen Teilnehmer.</p><button class="btn primary setup-next" id="nextGroupsStep" type="button">Weiter zum Start →</button></section>
+      <section class="panel setup-step hidden" id="groupsPanel"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number" id="groupsNumber">3</span><div><h3>Gruppen einteilen</h3><p>Vorschlag prüfen und bei Bedarf anpassen</p></div><span class="step-status" id="groupsStatus"></span><span class="step-action">Öffnen</span></div><div class="groups-heading"><div><h3>Gruppenphase</h3><p class="hint">Vorschlag prüfen und Teilnehmende bei Bedarf verschieben.</p></div><span class="groups-badge">Automatische Einteilung</span></div><p id="groupSuggestion" class="groups-summary"></p><div class="groups-options"><div class="field"><label for="groupCount">Anzahl der Gruppen</label><input id="groupCount" type="number" min="2" max="16" value="2"></div><label class="check"><input id="thirdPlace" type="checkbox"> Spiel um Platz 3</label></div><div id="groupTools"><button class="btn" id="shuffleGroups">Neu mischen</button>
+<details class="entry"><summary>Plätze tauschen</summary><select id="swapFirst" aria-label="Erste Auswahl"></select>
+<select id="swapSecond" aria-label="Zweite Auswahl"></select><button class="btn primary" id="swapPlayers">Tauschen</button></details></div>
+<p class="notice" id="qualificationInfo"></p><div id="groupAssignments" class="group-cards"></div><button class="btn primary setup-next" id="nextGroupsStep" type="button">Weiter zum Start →</button></section>
       <section class="panel setup-step collapsed" id="startStep"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number" id="startNumber">3</span><div><h3>Turnier starten</h3><p>Angaben prüfen, Timer wählen und erste Runde auslosen</p></div><span class="step-status" id="startStatus"></span><span class="step-action">Öffnen</span></div><p id="startHint" class="sub"></p><div class="timer-settings"><div class="field"><label for="timerModeSetup">Zeitmessung für Runde 1</label><select id="timerModeSetup"><option value="none">Ohne Timer</option><option value="round">Gemeinsamer Rundentimer</option><option value="field">Timer je Feld</option></select></div><div class="field"><label for="limitMinutesSetup">Optionales Rundenlimit</label><div class="limit-field"><input id="limitEnabledSetup" type="checkbox" aria-label="Rundenlimit aktivieren"><input id="limitMinutesSetup" type="number" min="1" max="120" step="0.5" inputmode="decimal" value="8" aria-label="Rundenlimit in Minuten"><span>Min.</span></div></div></div><p class="hint">Ein Zeitlimit gilt nur für den Rundentimer. Bei Ablauf bleiben Ergebnisse manuell erfassbar.</p><div class="row toolbar"><button class="btn dark" id="startRound" type="button">Runde 1 auslosen</button></div></section></div>
       <details class="panel data-tools"><summary><strong>Daten &amp; Sicherung</strong></summary><p class="hint">Der Stand wird auf diesem Gerät im Browser gespeichert. Für ein anderes Gerät ein Backup exportieren und dort importieren.</p><div class="row toolbar"><button class="btn" id="exportBackup" type="button">Backup sichern</button><button class="btn" id="importBackup" type="button">Backup importieren</button><input id="backupFile" class="hidden" type="file" accept=".json,application/json"><button class="btn" id="loadDemo" type="button">Demo mit 30 Spielern laden</button><button class="btn danger" id="reset" type="button">Turnierstand löschen</button></div><p class="hint">Die Demo ersetzt den aktuellen Turnierstand nach Bestätigung. Vorher bei Bedarf ein Backup sichern.</p></details>
     </section>
-    <section class="view" id="roundView"><h2>Spielrunde</h2><p class="sub" id="roundIntro"></p><div class="panel no-print"><div class="row"><button class="btn dark" id="openHall" type="button">Hallenansicht öffnen ↗</button><label class="check"><input type="checkbox" id="hallTableToggle"> Tabelle in der Hallenansicht zeigen</label></div><p class="hint">Spielplan und Tabelle erscheinen gemeinsam im zweiten Tab. Der Schalter wirkt sofort.</p></div><div id="roundContent"></div></section>
-    <section class="view" id="rankingView"><h2>Tabelle</h2><p class="sub">Siege, Satzdifferenz und Punktdifferenz bestimmen die Reihenfolge. Pausen zählen nicht als Sieg.</p><div class="panel" id="rankingContent"></div><div class="row toolbar"><button class="btn" id="printRanking" type="button">Drucken / PDF</button></div></section>
+    <section class="view" id="roundView"><h2>Spielrunde</h2><p class="sub" id="roundIntro"></p><div class="panel no-print"><div class="row"><button class="btn dark" id="openHall" type="button">Hallenansicht öffnen ↗</button><label class="check"><input type="checkbox" id="hallTableToggle"> Tabelle in der Hallenansicht zeigen</label></div><p class="hint">Spielplan und Tabelle erscheinen gemeinsam im zweiten Tab. Der Schalter wirkt sofort.</p></div><p class="hint" id="tourProgress"></p><div id="roundContent"></div></section>
+    <section class="view" id="rankingView"><h2>Tabelle</h2><p class="sub">Siege, Satzdifferenz und Punktdifferenz bestimmen die Reihenfolge. Pausen zählen nicht als Sieg.</p><section class="phone-only panel" id="compactRanks"><select id="rankFilter" aria-label="Tabelle wählen"></select><div id="rankRows"></div></section><div class="panel" id="rankingContent"></div><div class="row toolbar"><button class="btn" id="printRanking" type="button">Drucken / PDF</button></div></section>
     <section class="view" id="historyView"><h2>Turnierverlauf</h2><p class="sub">Alle ausgelosten Runden und gespeicherten Ergebnisse.</p><div id="historyContent"></div></section>
-    <div class="footer">Blitzturnier · offline nutzbar · Daten bleiben in diesem Browser</div>
+    <section class="view" id="moreView"><h2>Mehr</h2></section>
+<div class="phone-only" id="phoneDock"><button class="btn primary" id="phoneAction" hidden></button><nav aria-label="Mobile Navigation"><button data-view="setupView" class="active"><span aria-hidden="true">⌂</span>Start</button><button data-view="roundView" class=""><span aria-hidden="true">▦</span>Spiele</button><button data-view="rankingView" class=""><span aria-hidden="true">★</span>Tabelle</button><button data-view="historyView" class=""><span aria-hidden="true">☷</span>Verlauf</button><button data-view="moreView" class=""><span aria-hidden="true">•••</span>Mehr</button></nav></div>
+<div id="scoreToast" role="status" hidden><span id="savedField"></span><button class="btn" id="undoScore">Rückgängig</button></div><dialog id="scoreSheet" aria-label="Ergebnis eingeben"><div class="sheet-head"><strong>Ergebnis eingeben</strong><button class="btn" id="closeScore" autofocus>Schließen</button></div></dialog>
+<div class="footer">Blitzturnier · offline nutzbar · Daten bleiben in diesem Browser</div>
   </main>
   <section class="hall" id="hallView" aria-label="Hallenansicht"><div class="hall-top"><div><div class="hall-kicker">Badminton · Blitzturnier</div><h1 id="hallName">Blitzturnier</h1><p id="hallSubtitle"></p><p id="hallRoundTimerLine" class="hidden"><span id="hallTimerLabel">Rundenzeit</span>: <strong class="hall-timer" id="hallRoundClock">00:00</strong></p></div><button class="hall-btn" id="hallFullscreen" type="button">Vollbild ⛶</button></div><div class="hall-layout" id="hallLayout"><div><div class="hall-section-title"><h2>Spielplan</h2><small id="hallRoundLabel"></small></div><div class="hall-courts" id="hallCourts"></div><div class="hall-byes hidden" id="hallByes"></div></div><aside class="hall-table" id="hallTable"><h2>Tabelle</h2><div id="hallRanking"></div><p class="hall-page" id="hallPage"></p></aside></div><div class="ceremony hidden" id="hallCeremony" aria-live="polite"></div><div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div></section>
   <script>
@@ -62,7 +140,7 @@
     const $=id=>document.getElementById(id);
     const uid=()=>globalThis.crypto?.randomUUID?.()||'p'+Date.now().toString(36)+Math.random().toString(36).slice(2);
     const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const blank=()=>({version:1,name:'',courts:2,format:'single',structure:'league',groupCount:0,groupAssignments:{},thirdPlace:false,phase:'group',scoring:'standard',hallTable:true,timerMode:'none',timerLimitEnabled:false,timerMinutes:8,people:[],teams:[],rounds:[],finished:false,ceremonyStage:0,ceremonyRanking:[]});
+    const blank=()=>({version:1,name:'',courts:2,format:'single',structure:'league',groupCount:0,autoGroups:true,groupAssignments:{},thirdPlace:false,phase:'group',scoring:'standard',hallTable:true,timerMode:'none',timerLimitEnabled:false,timerMinutes:8,people:[],teams:[],rounds:[],finished:false,ceremonyStage:0,ceremonyRanking:[]});
     const hallMode=new URLSearchParams(location.search).has('halle');
     let state=load(),snapshot=read(),view='setupView',hallPage=0,lastCeremonyStage=null,setupOpenStep='rulesStep';
     function read(){try{return localStorage.getItem(KEY)}catch{return null}}
@@ -79,19 +157,320 @@
     function pair(a,b){return [a,b].sort().join('|')}
     function allMatches(){return state.rounds.flatMap(r=>r.matches)}
     function current(){return state.rounds.at(-1)}
-    function show(v){view=v;document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id===v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v));window.scrollTo({top:0,behavior:'smooth'})}
+    function show(v){view=v;mobileAction();document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id===v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v));window.scrollTo({top:0,behavior:'smooth'})}
     function groupUnits(){return state.format==='fixed'?state.teams.filter(t=>t.members.length===2&&t.members.every(id=>person(id)?.active)).map(t=>({id:t.id,label:sideName(t.members)})):active().map(p=>({id:p.id,label:p.name}))}
     function recommendedGroups(n){if(n<4)return 0;let options=[];for(let count=2;count<=Math.min(16,Math.floor(n/2));count++){let min=Math.floor(n/count),max=Math.ceil(n/count),score=(min<3?10:0)+Math.abs(n/count-3.5)+(max-min)*.1;options.push({count,score})}return options.sort((a,b)=>a.score-b.score||a.count-b.count)[0].count}
-    function ensureGroups(){let units=groupUnits(),n=units.length,suggested=recommendedGroups(n);if(!suggested)return;let count=state.groupCount>=2&&state.groupCount<=Math.floor(n/2)?state.groupCount:suggested;state.groupCount=count;let ids=new Set(units.map(u=>u.id));state.groupAssignments=Object.fromEntries(Object.entries(state.groupAssignments||{}).filter(([id,g])=>ids.has(id)&&g<count));let sizes=Array(count).fill(0);Object.values(state.groupAssignments).forEach(g=>sizes[g]++);for(const u of units)if(state.groupAssignments[u.id]===undefined){let g=sizes.indexOf(Math.min(...sizes));state.groupAssignments[u.id]=g;sizes[g]++}}
+    function ensureGroups(){let units=groupUnits(),n=units.length,suggested=recommendedGroups(n);if(!suggested)return;
+      if(!state.rounds.length && state.autoGroups && suggested!==state.groupCount){
+        state.groupCount=suggested;
+        state.groupAssignments={};
+      }
+      let count=state.groupCount>=2&&state.groupCount<=Math.floor(n/2)?state.groupCount:suggested;state.groupCount=count;let ids=new Set(units.map(u=>u.id));state.groupAssignments=Object.fromEntries(Object.entries(state.groupAssignments||{}).filter(([id,g])=>ids.has(id)&&g<count));let sizes=Array(count).fill(0);Object.values(state.groupAssignments).forEach(g=>sizes[g]++);for(const u of units)if(state.groupAssignments[u.id]===undefined){let g=sizes.indexOf(Math.min(...sizes));state.groupAssignments[u.id]=g;sizes[g]++}}
     function groupLabel(g){return 'Gruppe '+String.fromCharCode(65+g)}
     function formatText(){return {single:'Einzel · jeder gegen jeden',fixed:'Feste Doppel · jedes Team gegen jedes',partner:'Wechselnde Doppel · jeder mit jedem',opponent:'Wechselnde Doppel · jeder gegen jeden'}[state.format]}
-    function render(){if(hallMode){renderHall();return}renderSetup();renderSetupSteps();renderRound();renderRanking();renderHistory();$('hallTableToggle').checked=state.hallTable!==false;$('hallTableToggle').disabled=!!state.finished;$('saveStatus').textContent=state.savedAt?'✓ Lokal gespeichert · '+new Intl.DateTimeFormat('de-DE',{hour:'2-digit',minute:'2-digit'}).format(state.savedAt):'Noch kein Turnierstand gespeichert'}
+    const phone = window.matchMedia('(max-width:720px)');
+    const sheet = $('scoreSheet');
+    const dataTools = document.querySelector('.data-tools');
+    const hallTools = $('openHall').closest('.panel');
+    let selectedCourt = null;
+
+    function closeScore(){
+      if(selectedCourt === null) return;
+      const card = sheet.querySelector('.match');
+      $('scoreSlot')?.replaceWith(card);
+      card.querySelector('[data-next-score]')?.remove();
+      selectedCourt = null;
+      sheet.close();
+    }
+
+    function editCourt(index){
+      const card = $('roundContent').querySelectorAll('.match')[index];
+      if(!card || state.finished) return;
+      selectedCourt = index;
+      const slot = document.createElement('span');
+      slot.id = 'scoreSlot';
+      card.replaceWith(slot);
+      sheet.append(card);
+      if(current().matches.some((m,i)=>i!==index && !m.winner)){
+        card.querySelector('.match-actions .primary').insertAdjacentHTML('afterend',
+          '<button class="btn" data-next-score>Speichern &amp; nächstes offenes Feld</button>');
+      }
+      sheet.showModal();
+      sheet.scrollTop = 0;
+      markWinner();
+    }
+
+    function markWinner(){
+      if(selectedCourt === null) return;
+      const sets = [];
+      for(let j=0;j<3;j++){
+        const inputs = [...sheet.querySelectorAll('[data-set="'+j+'"] input')];
+        if(!inputs.length || inputs.some(input=>input.value==='')) break;
+        sets.push(inputs.map(input=>Number(input.value)));
+      }
+      const winner = scoreWinner(sets,state.scoring);
+      sheet.querySelectorAll('.board-name').forEach((el,i)=>el.classList.toggle('leading',winner===(i?'b':'a')));
+    }
+
+    function mobileAction(){
+      const action = $('phoneAction');
+      action.hidden = true;
+      if(!phone.matches || hallMode) return;
+      function offer(label,button){
+        action.hidden = false;
+        action.textContent = label;
+        action.disabled = button.disabled;
+        action.onclick = ()=>button.click();
+      }
+      const r = current();
+      if(view==='setupView'){
+        if((r || !$('startRound').disabled) && setupOpenStep==='startStep')
+          offer(r?'Zur Spielrunde':'Turnier starten',$('startRound'));
+        return;
+      }
+      if(view!=='roundView' || !r || state.finished) return;
+      if(r.complete){
+        const leagueDone = !needsGroups() && (state.format==='single' && !pairingsSingle().length ||
+          state.format==='fixed' && !pairingsFixed().length);
+        if(leagueDone || (needsGroups() && r.matches.some(m=>m.placement==='final')))
+          return offer('Siegerehrung starten',$('finishTournament'));
+        const endGroups = r.stage==='group' && !groupPairings().length;
+        offer(endGroups?'Endrunde starten':'Nächste Runde auslosen',$('nextRound'));
+
+        return;
+      }
+      const open = r.matches.filter(m=>!m.winner).length;
+      if(!open) return offer('Runde abschließen',$('completeRound'));
+      if(r.timerMode==='round' && !r.startedAt)
+        return offer('Rundentimer starten',document.querySelector('[data-timer="round:0:start"]'));
+      offer(open===1?'1 Ergebnis offen ›':open+' Ergebnisse offen ›',document.querySelector('.court-row:not(.scored)'));
+    }
+
+    function mobileLayout(){
+      if(hallMode) return;
+      closeScore();
+      if(!phone.matches && view==='moreView') show('roundView');
+      if(phone.matches) $('moreView').append(hallTools,dataTools);
+      else {
+        $('setupView').append(dataTools);
+        $('roundContent').before(hallTools);
+      }
+      document.querySelector('.hero h1').textContent=phone.matches && state.name?state.name:'Blitzturnier';
+      $('phoneMeta').textContent=[current()?'Runde '+state.rounds.length:'Vorbereitung',active().length+' aktiv',state.courts+(state.courts===1?' Feld':' Felder')].join(' · ');
+      mobileAction();
+    }
+
+    function courtList(r){
+      const done = r.matches.filter(m=>m.winner).length;
+      const rows = r.matches.map((m,i)=>{
+        const score = m.sets.map(set=>set.join(':')).join(' ');
+        const status = m.winner ? score || 'Aufgabe' : r.timerMode==='field'
+          ? '<span data-field-state="'+i+'">'+timerState(m)+'</span> <span data-field-clock="'+i+'"></span>' : 'Offen';
+        const group = m.stage==='group'?groupLabel(m.group):m.placement==='third'?'Platz 3':m.placement==='final'?'Finale':'';
+        return '<button class="court-row '+(m.winner?'scored':'')+'" data-court="'+i+'" '+(state.finished?'disabled':'')+'><b>Feld '+(i+1)+'</b><strong>'+esc(sideName(m.a))+'<br>'+esc(sideName(m.b))+'</strong><small>'+group+'<br>'+status+' ›</small></button>';
+      });
+      return '<div class="phone-only">'+done+' von '+r.matches.length+' Spielen beendet<progress id="courtProgress" value="'+done+'" max="'+r.matches.length+'"></progress>'+rows.join('')+'</div>';
+    }
+
+    phone.addEventListener('change',mobileLayout);
+    $('closeScore').onclick=closeScore;
+    sheet.oncancel=closeScore;
+    sheet.addEventListener('input',()=>queueMicrotask(markWinner));
+    sheet.addEventListener('click',e=>{
+      if(e.target.closest('[data-step]')) queueMicrotask(markWinner);
+      if(!e.target.closest('[data-next-score]')) return;
+      const index = selectedCourt;
+      const round = current();
+      if(!saveMatch(index) || round!==current()) return;
+      const pending = round.matches.map((m,i)=>i).filter(i=>!round.matches[i].winner);
+      if(pending.length) editCourt(pending.find(i=>i>index) ?? pending[0]);
+    });
+    document.addEventListener('click',e=>{
+      const row = e.target.closest('[data-court]');
+      if(row) editCourt(Number(row.dataset.court));
+    });
+
+    let rankGroup = 'all', undoTimeout;
+    const scoreDrafts = new Map();
+    function rememberScore(input){
+      const index = Number(input.dataset.score.split(':')[0]);
+      const match = current().matches[index];
+      const fields = input.closest('.match').querySelectorAll('[data-score]');
+      scoreDrafts.set(match.id,{base:JSON.stringify(match.sets),values:Array.from(fields,x=>x.value)});
+    }
+    function restoreScores(){
+      current()?.matches.forEach((match,index)=>{
+        const draft = scoreDrafts.get(match.id);
+        if(!draft || draft.base!==JSON.stringify(match.sets)) return;
+        const fields = document.querySelectorAll('[data-score^="'+index+':"]');
+        fields.forEach((field,i)=>field.value=draft.values[i]);
+        if(fields.length) syncThird(fields[0].closest('.match'));
+      });
+    }
+    function savedScore(round,index,previous){
+      const toast = $('scoreToast');
+      clearTimeout(undoTimeout);
+      toast.hidden=false;
+      $('savedField').textContent='Feld '+(index+1)+' gespeichert';
+      $('undoScore').onclick=()=>{
+        toast.hidden=true;
+        if(current()!==round || round.complete || state.finished) return;
+        scoreDrafts.delete(previous.id);
+        round.matches[index]=previous;
+        if(save()) render();
+      };
+      undoTimeout=setTimeout(()=>toast.hidden=true,8000);
+    }
+
+    function listPeople(){
+      const term=$('findPerson').value.trim().toLocaleLowerCase('de');
+      const list=state.people.filter(p=>p.name.toLocaleLowerCase('de').includes(term))
+        .sort((a,b)=>a.name.localeCompare(b.name,'de'));
+      $('peopleSummary').textContent='Teilnehmende · '+active().length+' aktiv von '+state.people.length;
+      $('peopleList').innerHTML=list.map(p=>{
+        const actions=[[p.active?'withdraw':'reactivate',p.active?'Ausscheiden':'Reaktivieren'],['rename','Name bearbeiten']];
+        if(p.active) actions.push(['replace','Ersetzen']);
+        if(!state.rounds.length) actions.push(['remove','Entfernen']);
+        return `<details class="entry"><summary>${esc(p.name)} <small>${p.active?'':'Ausgeschieden'}</small></summary>
+          <div class="row">${state.finished?'Turnier beendet':actions.map(([key,label])=>
+          `<button class="btn" data-person-action="${key}" data-id="${esc(p.id)}">${label}</button>`).join('')}</div></details>`;
+      }).join('') || '<p class="hint">Keine Einträge</p>';
+    }
+    $('findPerson').oninput=listPeople;
+    $('addList').onclick=()=>{
+      if(state.finished)return;
+      const names=new Set(state.people.map(p=>p.name.toLocaleLowerCase('de')));
+      const additions=[];
+      const lines=$('bulkNames').value.split(/\r?\n/).map(x=>x.trim().replace(/\s+/g,' ')).filter(Boolean);
+      if(lines.some(x=>x.length>80))return alert('Maximal 80 Zeichen pro Name.');
+      for(const name of lines){
+        const key=name.toLocaleLowerCase('de');
+        if(names.has(key))continue;
+        names.add(key);
+        additions.push({id:uid(),name,active:true});
+      }
+      state.people.push(...additions);
+      if(save()){
+        $('bulkNames').value='';
+        $('findPerson').value='';
+        render();
+        $('listResult').textContent=additions.length+' hinzugefügt · '+(lines.length-additions.length)+' doppelt';
+      }
+    };
+    function groupTools(){
+      const units=groupUnits();
+      const sizes=Array(state.groupCount).fill(0);
+      const locked=!!state.rounds.length;
+      for(const unit of units)sizes[state.groupAssignments[unit.id]]++;
+      $('groupTools').hidden=locked || units.length<4;
+      const options=units.map(u=>`<option value="${esc(u.id)}">${groupLabel(state.groupAssignments[u.id])} · ${esc(u.label)}</option>`).join('');
+      $('swapFirst').innerHTML=$('swapSecond').innerHTML=options;
+      $('swapSecond').selectedIndex=units.findIndex(u=>state.groupAssignments[u.id]!==state.groupAssignments[units[0].id]);
+      const count=state.groupCount;
+      const extra=2**Math.ceil(Math.log2(Math.max(4,count)))-count;
+      $('qualificationInfo').textContent=count<2?'':('Weiter kommen alle Gruppensieger'+(extra?' und die '+extra+' besten weiteren Teilnehmer':'')+'. Bei freien Plätzen zählen Siegquote, dann Satz- und Punktdifferenz je Spiel, zuletzt der Name.');
+      $('groupAssignments').querySelectorAll('.group-card').forEach((card,i)=>{
+        const warning=sizes[i]<3 || sizes[i]<Math.max(...sizes);
+        card.classList.toggle('uneven',warning);
+        if(sizes[i]<3)card.querySelector('strong').append(' · unter 3');
+      });
+    }
+    $('shuffleGroups').onclick=()=>{
+      if(state.rounds.length || !confirm('Alle Gruppen neu mischen? Die bisherige Zuordnung wird ersetzt.'))return;
+      const units=groupUnits();
+      for(let i=units.length-1;i>0;i--){
+        const j=Math.floor(Math.random()*(i+1));
+        [units[i],units[j]]=[units[j],units[i]];
+      }
+      units.forEach((u,i)=>state.groupAssignments[u.id]=i%state.groupCount);
+      if(save())render();
+    };
+    $('swapPlayers').onclick=()=>{
+      if(state.rounds.length)return;
+      const a=$('swapFirst').value,b=$('swapSecond').value,g=state.groupAssignments;
+      if(!a || !b || g[a]===g[b])return alert('Bitte zwei verschiedene Gruppen wählen.');
+      state.autoGroups=false;
+      [g[a],g[b]]=[g[b],g[a]];
+      if(save())render();
+    };
+    function mobileRanks(){
+      const groups=needsGroups();
+      if(!groups || Number(rankGroup)>=state.groupCount)rankGroup='all';
+      const selector=$('rankFilter');
+      selector.hidden=!groups;
+      selector.innerHTML='<option value="all">Gesamtwertung</option>'+Array.from({length:groups?state.groupCount:0},(_,i)=>
+        `<option value="${i}">${groupLabel(i)}</option>`).join('');
+      selector.value=rankGroup;
+      const specific=groups && rankGroup!=='all';
+      const rows=specific?groupStats(Number(rankGroup)):groups && state.finished?finalRanking():stats();
+      const matches=allMatches().filter(m=>m.winner && (!specific || m.group===Number(rankGroup)));
+      $('rankRows').innerHTML='<div class="rankLine hint"><span>Pl.</span><span>Name</span><span>Siege</span><span>Sp.</span><span>Punkte</span></div>'+rows.map((row,i)=>{
+        const games=[];
+        for(const m of matches){
+          const side=needsTeams()?m.teamA===row.id?'a':m.teamB===row.id?'b':null:m.a.includes(row.id)?'a':m.b.includes(row.id)?'b':null;
+          if(!side)continue;
+          const time=Number.isFinite(m.durationMs)?' · '+clockText(m.durationMs):'';
+          games.push('<p>'+ (side===m.winner?'Sieg':'Niederlage')+' gegen '+esc(sideName(side==='a'?m.b:m.a))+time+'</p>');
+        }
+        return `<details class="entry"><summary class="rankLine"><b>${i+1}</b><strong>${esc(row.label)}${row.active?'':' (ausgeschieden)'}</strong><span>${row.wins}</span><span>${row.played}</span><span>${row.pointsFor}:${row.pointsAgainst}</span></summary>
+          <div class="hint">Sätze ${row.setsFor}:${row.setsAgainst} · Punktdifferenz ${row.pointsFor-row.pointsAgainst}${games.join('')}</div></details>`;
+      }).join('');
+    }
+    $('rankFilter').onchange=e=>{rankGroup=e.target.value;mobileRanks()};
+    function progressInfo(){
+      const r=current(),games=allMatches(),done=games.filter(m=>m.winner);
+      if(!r || state.finished)return '';
+      if(!['single','fixed'].includes(state.format))return done.length+' Spiele beendet';
+      let total;
+      let waves=0;
+      if(needsGroups()){
+        const groups=games.filter(m=>m.stage==='group').length+groupPairings().length;
+        const size=2**Math.ceil(Math.log2(Math.max(4,state.groupCount)));
+        total=groups+size-1+Number(!!state.thirdPlace);
+        waves=Math.ceil((groups-done.filter(m=>m.stage==='group').length)/state.courts);
+        let played=done.filter(m=>m.stage==='knockout').length;
+        for(let stage=size/2;stage>=1;stage/=2){
+          const count=stage===1 && state.thirdPlace?2:stage;
+          waves+=Math.ceil(Math.max(0,count-played)/state.courts);
+          played=Math.max(0,played-count);
+        }
+      }else{
+        total=games.length+(needsTeams()?pairingsFixed():pairingsSingle()).length;
+        waves=Math.ceil((total-done.length)/Math.max(1,Math.min(state.courts,Math.floor(groupUnits().length/2))));
+      }
+      const timed=done.filter(m=>!m.forfeit && m.durationMs>0);
+      let result=done.length+' von '+total+' Spielen · '+Math.round(100*done.length/total)+' %';
+      if(waves && timed.length>=2){
+        const mean=timed.reduce((sum,m)=>sum+m.durationMs,0)/timed.length;
+        const end=new Date(Date.now()+waves*mean);
+        result+=' · Ende ca. '+end.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr ohne Pausen';
+      }
+      return result;
+    }
+    function enhanceRound(){
+      const r=current();
+      $('scoreToast').hidden=true;
+      $('tourProgress').textContent=progressInfo();
+      if(!r)return;
+      if(!state.finished)restoreScores();
+      if(state.finished){
+        const parts=ceremonyParts(),stage=state.ceremonyStage||0;
+        const next=document.querySelector('[data-ceremony="1"]');
+        const rank=parts.podium[stage-parts.pages];
+        next.textContent=stage>=parts.max?'Alle Plätze gezeigt':stage<parts.pages?'Weitere Plätze zeigen →':'Platz '+rank+' enthüllen →';
+        next.parentElement.classList.add('remoteControls');
+        next.parentElement.parentElement.classList.add('remotePanel');
+        $('roundContent').prepend(next.parentElement.parentElement);
+      }
+    }
+    function render(){if(hallMode){renderHall();return}closeScore();renderSetup();renderSetupSteps();renderRound();enhanceRound();mobileLayout();renderRanking();mobileRanks();renderHistory();$('hallTableToggle').checked=state.hallTable!==false;$('hallTableToggle').disabled=!!state.finished;$('saveStatus').textContent=state.savedAt?'✓ Lokal gespeichert · '+new Intl.DateTimeFormat('de-DE',{hour:'2-digit',minute:'2-digit'}).format(state.savedAt):'Noch kein Turnierstand gespeichert'}
     function renderSetup(){
       $('tournamentName').value=state.name;$('courts').value=state.courts;$('format').value=state.format;$('structure').value=state.structure||'league';$('scoring').value=state.scoring;
       $('format').disabled=!!state.rounds.length;$('structure').disabled=!!state.rounds.length;$('scoring').disabled=!!state.rounds.length;
       $('formatHint').textContent=state.format==='partner'?'Jede Partnerpaarung soll einmal gemeinsam spielen. Gegner können sich dabei wiederholen.':state.format==='opponent'?'Jede Gegnerpaarung darf nur einmal vorkommen. Partner können sich wiederholen.':state.format==='fixed'?'Jedes feste Team spielt einmal gegen jedes andere Team.':'Jede Person spielt einmal gegen jede andere Person.';
-      $('peopleSummary').textContent=`Teilnehmende anzeigen (${active().length} aktiv)`;$('peopleList').innerHTML=state.people.length?state.people.map(p=>`<div class="person"><strong>${esc(p.name)}</strong><span class="tag ${p.active?'':'off'}">${p.active?'Aktiv':'Ausgeschieden'}</span><button class="btn small" data-person-action="${p.active?'withdraw':'reactivate'}" data-id="${esc(p.id)}">${p.active?'Ausscheiden':'Reaktivieren'}</button>${p.active?`<button class="btn small" data-person-action="replace" data-id="${esc(p.id)}">Ersetzen</button>`:''}${state.rounds.length?'':`<button class="btn small danger" data-person-action="remove" data-id="${esc(p.id)}">Entfernen</button>`}</div>`).join(''):'<div class="empty">Noch keine Personen eingetragen.</div>';
-      $('teamsPanel').classList.toggle('hidden',state.format!=='fixed');$('structure').querySelector('[value=groups]').disabled=!['single','fixed'].includes(state.format);if(state.structure==='groups'&&['single','fixed'].includes(state.format)){if(!state.rounds.length)ensureGroups();let units=groupUnits(),suggested=recommendedGroups(units.length),sizes=Array(state.groupCount||0).fill(0);Object.values(state.groupAssignments).forEach(g=>{if(sizes[g]!==undefined)sizes[g]++});$('groupsPanel').classList.remove('hidden');$('groupCount').value=state.groupCount||2;$('groupCount').disabled=!!state.rounds.length;$('thirdPlace').checked=!!state.thirdPlace;$('thirdPlace').disabled=!!state.rounds.length;$('groupSuggestion').textContent=units.length<4?'Mindestens vier Einzel oder vier feste Doppel sind nötig.':`Vorschlag für ${units.length} ${state.format==='fixed'?'Teams':'Personen'}: ${suggested} Gruppen. Aktuell ${sizes.map((n,i)=>`${groupLabel(i)}: ${n}`).join(' · ')} · ${sizes.reduce((n,x)=>n+x*(x-1)/2,0)} Gruppenspiele.`;$('groupAssignments').innerHTML=sizes.map((size,g)=>`<section class="group-card" aria-label="${groupLabel(g)}"><div class="group-card-head"><strong>${groupLabel(g)}</strong><span>${size} ${state.format==='fixed'?'Teams':'Personen'} · ${size*(size-1)/2} Spiele</span></div><div class="group-card-list">${units.filter(u=>state.groupAssignments[u.id]===g).map(u=>`<div class="group-member"><label for="group-${esc(u.id)}">${esc(u.label)}</label><select id="group-${esc(u.id)}" data-group-unit="${esc(u.id)}" aria-label="Gruppe für ${esc(u.label)}" ${state.rounds.length?'disabled':''}>${sizes.map((_,i)=>`<option value="${i}" ${g===i?'selected':''}>${groupLabel(i)}</option>`).join('')}</select></div>`).join('')||'<div class="group-card-empty">Noch niemand zugeordnet</div>'}</div></section>`).join('')}else $('groupsPanel').classList.add('hidden');
+      listPeople();
+      $('addList').disabled=!!state.finished;
+      $('teamsPanel').classList.toggle('hidden',state.format!=='fixed');$('structure').querySelector('[value=groups]').disabled=!['single','fixed'].includes(state.format);if(state.structure==='groups'&&['single','fixed'].includes(state.format)){if(!state.rounds.length)ensureGroups();let units=groupUnits(),suggested=recommendedGroups(units.length),sizes=Array(state.groupCount||0).fill(0);Object.values(state.groupAssignments).forEach(g=>{if(sizes[g]!==undefined)sizes[g]++});$('groupsPanel').classList.remove('hidden');$('groupCount').value=state.groupCount||2;$('groupCount').disabled=!!state.rounds.length;$('thirdPlace').checked=!!state.thirdPlace;$('thirdPlace').disabled=!!state.rounds.length;$('groupSuggestion').textContent=units.length<4?'Mindestens vier Einzel oder vier feste Doppel sind nötig.':`Vorschlag für ${units.length} ${state.format==='fixed'?'Teams':'Personen'}: ${suggested} Gruppen. Aktuell ${sizes.map((n,i)=>`${groupLabel(i)}: ${n}`).join(' · ')} · ${sizes.reduce((n,x)=>n+x*(x-1)/2,0)} Gruppenspiele.`;$('groupAssignments').innerHTML=sizes.map((size,g)=>`<details class="group-card" aria-label="${groupLabel(g)}"><summary class="group-card-head"><strong>${groupLabel(g)}</strong><span>${size} ${state.format==='fixed'?'Teams':'Personen'} · ${size*(size-1)/2} Spiele ⌄</span></summary><div class="group-card-list">${units.filter(u=>state.groupAssignments[u.id]===g).map(u=>`<div class="group-member"><label for="group-${esc(u.id)}">${esc(u.label)}</label><select id="group-${esc(u.id)}" data-group-unit="${esc(u.id)}" aria-label="Gruppe für ${esc(u.label)}" ${state.rounds.length?'disabled':''}>${sizes.map((_,i)=>`<option value="${i}" ${g===i?'selected':''}>${groupLabel(i)}</option>`).join('')}</select></div>`).join('')||'<div class="group-card-empty">Noch niemand zugeordnet</div>'}</div></details>`).join('');groupTools()}else $('groupsPanel').classList.add('hidden');
       $('teamsList').innerHTML=state.teams.map((t,i)=>`<div class="team-row"><span>${i+1}.</span><select data-team="${esc(t.id)}" data-slot="0" ${state.rounds.length?'disabled':''}>${teamOptions(t.members[0])}</select><select data-team="${esc(t.id)}" data-slot="1" ${state.rounds.length?'disabled':''}>${teamOptions(t.members[1])}</select>${state.rounds.length?'':`<button class="btn small danger" data-remove-team="${esc(t.id)}">×</button>`}</div>`).join('');
       $('addTeam').disabled=!!state.rounds.length||!!state.finished;$('addPerson').disabled=!!state.finished;$('saveSettings').disabled=!!state.finished;
       const reason=readiness();$('startHint').textContent=state.finished?'Turnier beendet. Änderungen sind nach „Turnier fortsetzen“ möglich.':reason||`${formatText()} · ${active().length} Aktive · ${state.courts} Feld${state.courts===1?'':'er'}`;
@@ -99,15 +478,18 @@
     }
     function needsTeams(){return state.format==='fixed'}
     function needsGroups(){return state.structure==='groups'&&['single','fixed'].includes(state.format)}
-    function minimumPeople(){return state.format==='single'&&!needsGroups()?2:4}
-    function enoughPeople(){return active().length>=minimumPeople()}
+    function minimumPeople(){
+      if(needsTeams() && needsGroups())return 8;
+      return state.format==='single' && !needsGroups()?2:4;
+    }
+    function enoughPeople(){return active().length>=minimumPeople() && (!needsTeams() || active().length%2===0)}
     function teamsReady(){if(!needsTeams())return true;let used=state.teams.flatMap(t=>t.members);return state.teams.length>=2&&used.every(Boolean)&&new Set(used).size===used.length&&active().every(p=>used.includes(p.id))&&used.every(id=>person(id)?.active)}
     function groupsReady(){if(!needsGroups())return true;let units=groupUnits();if(units.length<4||state.groupCount<2)return false;let sizes=Array(state.groupCount).fill(0);for(const unit of units){let g=state.groupAssignments?.[unit.id];if(!Number.isInteger(g)||g<0||g>=sizes.length)return false;sizes[g]++}return sizes.every(n=>n>=2)}
     function setupSteps(){return ['rulesStep','peopleStep',...(needsTeams()?['teamsPanel']:[]),...(needsGroups()?['groupsPanel']:[]),'startStep']}
     function openSetupStep(id){if(!setupSteps().includes(id))return;setupOpenStep=setupOpenStep===id?null:id;renderSetupSteps();if(setupOpenStep)$(id).scrollIntoView({behavior:'smooth',block:'start'})}
     function advanceSetupStep(id){setupOpenStep=id;renderSetupSteps();$(id).scrollIntoView({behavior:'smooth',block:'start'})}
     function renderSetupSteps(){let steps=setupSteps(),started=state.rounds.length>0,ready=!!state.name.trim()&&enoughPeople()&&teamsReady()&&groupsReady();if(setupOpenStep&&!steps.includes(setupOpenStep))setupOpenStep=steps[steps.length-1];$('teamsPanel').classList.toggle('hidden',!needsTeams());$('groupsPanel').classList.toggle('hidden',!needsGroups());$('groupsNumber').textContent=String(steps.indexOf('groupsPanel')+1);$('startNumber').textContent=String(steps.length);let labels={rulesStep:state.name.trim()?'✓ Gespeichert':'Noch offen',peopleStep:enoughPeople()?`✓ ${active().length} aktiv`:`${active().length} von ${minimumPeople()}`,teamsPanel:teamsReady()?'✓ Teams bereit':'Noch offen',groupsPanel:groupsReady()?'✓ Gruppen bereit':'Noch offen',startStep:started?'✓ Gestartet':ready?'Bereit':'Noch offen'};for(const id of steps){let el=$(id),open=id===setupOpenStep,heading=el.querySelector('.step-heading');el.classList.toggle('collapsed',!open);el.classList.toggle('current',open);el.classList.toggle('done',id==='rulesStep'?!!state.name.trim():id==='peopleStep'?enoughPeople():id==='teamsPanel'?teamsReady():id==='groupsPanel'?groupsReady():started);heading.setAttribute('aria-expanded',String(open));heading.setAttribute('aria-label',`${heading.querySelector('h3').textContent} ${open?'einklappen':'öffnen'}`);heading.querySelector('.step-action').textContent=open?'Einklappen':'Öffnen';$(id==='rulesStep'?'rulesStatus':id==='peopleStep'?'peopleStatus':id==='teamsPanel'?'teamsStatus':id==='groupsPanel'?'groupsStatus':'startStatus').textContent=labels[id]}
-      $('nextPeopleStep').textContent=needsTeams()?'Weiter zu Schritt 3 · Doppel bilden →':needsGroups()?'Weiter zu Schritt 3 · Gruppen einteilen →':'Weiter zum Start →';$('nextPeopleStep').disabled=!enoughPeople();$('nextTeamsStep').textContent=needsGroups()?'Weiter zu den Gruppen →':'Weiter zum Start →';$('nextTeamsStep').disabled=!teamsReady();$('nextGroupsStep').disabled=!groupsReady();$('startRound').textContent=started?state.finished?'Siegerehrung ansehen':'Zur Spielrunde':'Runde 1 auslosen';$('startRound').disabled=!started&&!ready}
+      $('nextPeopleStep').textContent=needsTeams()?'Weiter zu Schritt 3 · Doppel bilden →':needsGroups()?'Weiter zu Schritt 3 · Gruppen einteilen →':'Weiter zum Start →';$('nextPeopleStep').disabled=!enoughPeople();$('nextTeamsStep').textContent=needsGroups()?'Weiter zu den Gruppen →':'Weiter zum Start →';$('nextTeamsStep').disabled=!teamsReady();$('nextGroupsStep').disabled=!groupsReady();$('startRound').textContent=started?state.finished?'Siegerehrung ansehen':'Zur Spielrunde':'Runde 1 auslosen';$('startRound').disabled=!started&&!ready;if(view==="setupView")mobileAction()}
     function teamOptions(selected){return `<option value="">Person wählen</option>`+state.people.filter(p=>p.active||p.id===selected).map(p=>`<option value="${esc(p.id)}" ${p.id===selected?'selected':''}>${esc(p.name)}</option>`).join('')}
     function readiness(){if(!state.name.trim())return'Bitte einen Turniernamen eingeben.';if(state.structure==='groups'&&(!['single','fixed'].includes(state.format)||groupUnits().length<4))return'Für die Gruppenphase sind mindestens vier Einzel oder vier feste Doppel nötig.';if(state.structure==='groups'&&state.groupCount>=2){let sizes=Array(state.groupCount).fill(0);for(const u of groupUnits())if(sizes[state.groupAssignments?.[u.id]]!==undefined)sizes[state.groupAssignments[u.id]]++;if(sizes.some(n=>n<2))return'Jede Gruppe braucht mindestens zwei aktive Teilnehmer.'}if(state.format==='single'&&active().length<2)return'Für Einzel sind mindestens zwei Aktive nötig.';if(state.format!=='single'&&active().length<4)return'Für Doppel sind mindestens vier Aktive nötig.';if(state.format==='fixed'){let used=state.teams.flatMap(t=>t.members);if(state.teams.length<2||used.some(id=>!id)||new Set(used).size!==used.length||active().some(p=>!used.includes(p.id))||used.some(id=>!person(id)?.active))return'Bitte alle Aktiven genau einem vollständigen Doppel zuordnen (mindestens zwei Teams).'}return''}
     function pairingsFixed(){let units=state.teams.filter(t=>t.members.every(id=>person(id)?.active));let done=new Set(allMatches().filter(m=>m.a.length===2).map(m=>pair(m.teamA,m.teamB)));let out=[];for(let i=0;i<units.length;i++)for(let j=i+1;j<units.length;j++)if(!done.has(pair(units[i].id,units[j].id)))out.push({a:[...units[i].members],b:[...units[j].members],teamA:units[i].id,teamB:units[j].id});return out}
@@ -169,10 +551,10 @@
     function controlTimer(scope,index,action){let r=current(),timer=scope==='round'?r:r?.matches[index];if(!r||r.complete||!timer||(scope==='round'&&r.timerMode!=='round')||(scope==='field'&&(r.timerMode!=='field'||timer.winner)))return;let drafts=[...document.querySelectorAll('[data-score]')].map(el=>[el.dataset.score,el.value]),now=Date.now();if(action==='start'){if(Number.isFinite(timer.startedAt))return;timer.startedAt=now;timer.pausedMs=0}else if(action==='pause'){if(!Number.isFinite(timer.startedAt)||Number.isFinite(timer.pausedAt))return;timer.pausedAt=now}else if(action==='resume'){if(!Number.isFinite(timer.pausedAt))return;timer.pausedMs=(timer.pausedMs||0)+Math.max(0,now-timer.pausedAt);delete timer.pausedAt}else return;if(save()){render();for(const [key,value] of drafts){let field=document.querySelector(`[data-score="${key}"]`);if(field)field.value=value}document.querySelectorAll('.match').forEach(syncThird)}}
     function timerButtons(scope,index,timer){if(!Number.isFinite(timer.startedAt))return`<button class="btn primary small" data-timer="${scope}:${index}:start">Starten</button>`;if(Number.isFinite(timer.pausedAt))return`<button class="btn primary small" data-timer="${scope}:${index}:resume">Fortsetzen</button>`;return`<button class="btn small" data-timer="${scope}:${index}:pause">Pausieren</button>`}
     function refreshTimers(){let r=current();if(!r)return;let roundClock=$('roundClock'),hallClock=$('hallRoundClock');if(roundClock)roundClock.textContent=roundDisplay(r);if(hallClock)hallClock.textContent=roundDisplay(r);let expired=r.timerMode==='round'&&r.timeLimitMs&&elapsedMs(r)!==null&&elapsedMs(r)>=r.timeLimitMs;for(const status of document.querySelectorAll('[data-round-state]')){status.textContent=timerState(r,r.timeLimitMs);status.classList.toggle('expired',!!expired)}if(hallClock)hallClock.classList.toggle('expired',!!expired);r.matches.forEach((m,i)=>{for(const element of document.querySelectorAll(`[data-field-clock="${i}"]`))element.textContent=matchTime(r,m)===null?'—':clockText(matchTime(r,m));for(const element of document.querySelectorAll(`[data-field-state="${i}"]`))element.textContent=m.winner?'Beendet':timerState(m)})}
-    function renderRound(){let r=current();$('roundIntro').textContent=r?`${state.structure==='groups'?(r.stage==='knockout'?'Endrunde':'Gruppenphase')+' · ':''}${formatText()} · ${state.scoring==='short'?'ein Satz bis 11':'zwei Gewinnsätze bis 21'} · ${state.courts} Feld${state.courts===1?'':'er'}`:'Noch keine Runde ausgelost.';if(!r){$('roundContent').innerHTML='<div class="empty">Lege das Turnier unter Vorbereitung an und lose die erste Runde aus.</div>';return}let html=`<div class="round-title"><h3>Runde ${state.rounds.length}${r.complete?' · abgeschlossen':''}</h3><small>${r.matches.length} Spiel${r.matches.some(m=>m.placement==='final'||r.matches.length===1)?'':'e'} · ${r.byes.length} Pause${r.byes.length===1?'':'n'}</small></div>`;if(r.timerMode==='round')html+=`<div class="timer-bar"><span>Runden${r.timeLimitMs?'restzeit':'zeit'}</span><strong id="roundClock">${roundDisplay(r)}</strong><span class="timer-state" data-round-state>${timerState(r,r.timeLimitMs)}</span>${r.complete?'':timerButtons('round',0,r)}${r.timeLimitMs?`<span class="hint">Limit ${clockText(r.timeLimitMs)}</span>`:''}</div>`;html+='<div class="grid">';
+    function renderRound(){let r=current();$('roundIntro').textContent=r?`${state.structure==='groups'?(r.stage==='knockout'?'Endrunde':'Gruppenphase')+' · ':''}${formatText()} · ${state.scoring==='short'?'ein Satz bis 11':'zwei Gewinnsätze bis 21'} · ${state.courts} Feld${state.courts===1?'':'er'}`:'Noch keine Runde ausgelost.';if(!r){$('roundContent').innerHTML='<div class="empty">Lege das Turnier unter Vorbereitung an und lose die erste Runde aus.</div>';return}let html=`<div class="round-title"><h3>Runde ${state.rounds.length}${r.complete?' · abgeschlossen':''}</h3><small>${r.matches.length} Spiel${r.matches.some(m=>m.placement==='final'||r.matches.length===1)?'':'e'} · ${r.byes.length} Pause${r.byes.length===1?'':'n'}</small></div>`;if(r.timerMode==='round')html+=`<div class="timer-bar"><span>Runden${r.timeLimitMs?'restzeit':'zeit'}</span><strong id="roundClock">${roundDisplay(r)}</strong><span class="timer-state" data-round-state>${timerState(r,r.timeLimitMs)}</span>${r.complete?'':timerButtons('round',0,r)}${r.timeLimitMs?`<span class="hint">Limit ${clockText(r.timeLimitMs)}</span>`:''}</div>`;html+=courtList(r)+'<div class="grid">';
       r.matches.forEach((m,i)=>{const sets=state.scoring==='short'?1:3,third=state.scoring==='standard'&&needsThird(m.sets),scoreCell=(side,j)=>`<div class="board-score ${j===2&&!third?'hidden':''}" data-set="${j}" data-side="${side==='a'?0:1}" ${j===2?'data-third':''}><input aria-label="${esc(sideName(m[side]))}, Satz ${j+1}, Punkte" type="number" inputmode="numeric" min="0" max="${state.scoring==='short'?15:30}" placeholder="–" data-score="${i}:${j}:${side==='a'?0:1}" value="${m.sets[j]?.[side==='a'?0:1]??''}"><div class="score-steps"><button type="button" aria-label="${esc(sideName(m[side]))}, Satz ${j+1}: Punkt hinzufügen" data-step="${i}:${j}:${side==='a'?0:1}:1">+</button><button type="button" aria-label="${esc(sideName(m[side]))}, Satz ${j+1}: Punkt abziehen" data-step="${i}:${j}:${side==='a'?0:1}:-1">−</button></div></div>`;html+=`<div class="match"><div class="match-head">Feld ${i+1}${m.stage==='group'?' · '+groupLabel(m.group):m.stage==='knockout'?' · '+(m.placement==='final'?'Finale':m.placement==='third'?'Platz 3':'Endrunde'):''}</div><div class="scoreboard" style="--sets:${state.scoring==='short'?1:third?3:2}"><div class="board-grid ${sets===1?'short':''}"><span></span>${Array.from({length:sets},(_,j)=>`<span class="board-head ${j===2&&!third?'hidden':''}" ${j===2?'data-third':''}>Satz ${j+1}</span>`).join('')}</div>${['a','b'].map(side=>`<div class="board-grid ${sets===1?'short':''}"><div class="board-name">${esc(sideName(m[side]))}</div>${Array.from({length:sets},(_,j)=>scoreCell(side,j)).join('')}</div>`).join('')}<p class="board-help">Punkte antippen oder mit + / − ändern.</p></div>${r.timerMode==='field'?`<div class="field-timer"><strong data-field-clock="${i}">${matchTime(r,m)===null?'—':clockText(matchTime(r,m))}</strong><span class="timer-state" data-field-state="${i}">${m.winner?'Beendet':timerState(m)}</span>${m.winner||r.complete?'':timerButtons('field',i,m)}</div>`:''}${m.winner?`<p class="result">${m.forfeit?'Aufgabe · ':''}Sieger: ${esc(sideName(m[m.winner]))}${m.sets.length?' · '+m.sets.map(s=>s.join(':')).join(', '):''}</p>`:''}${r.timerMode==='round'&&Number.isFinite(m.durationMs)?`<p class="result duration">Spieldauer: ${clockText(m.durationMs)}</p>`:''}<div class="row toolbar match-actions"><button class="btn primary" data-save-match="${i}">Ergebnis ${m.winner?'korrigieren':'speichern'}</button>${!m.winner?`<button class="btn" data-forfeit="${i}">Aufgabe</button>`:''}</div></div>`});html+='</div>';
       if(r.byes.length)html+=`<div class="notice">Pause: ${r.byes.map(name).map(esc).join(', ')}</div>`;
-      html+=state.finished?`<div class="panel"><h3>Siegerehrung</h3><p class="sub">${ceremonyLabel(state.ceremonyStage||0)} · Schritt ${state.ceremonyStage||0} von ${ceremonyParts().max}</p><div class="row toolbar"><button class="btn" data-ceremony="-1" ${(state.ceremonyStage||0)===0?'disabled':''}>← Zurück</button><button class="btn primary" data-ceremony="1" ${(state.ceremonyStage||0)>=ceremonyParts().max?'disabled':''}>Weiter →</button><button class="btn" id="resetCeremony">Siegerehrung zurücksetzen</button><button class="btn danger" id="resumeTournament">Turnier fortsetzen</button></div><p class="hint">Die Platzierungen erscheinen live in der Hallenansicht. Dort funktionieren auch Leertaste, Pfeiltasten und R.</p></div>`:r.complete?`<div class="panel"><h3>Nächste Runde</h3>${timerControls('Next')}<div class="row toolbar"><button class="btn dark" id="nextRound" ${state.structure==='groups'&&r.stage==='knockout'&&r.matches.some(m=>m.placement==='final'||r.matches.length===1)?'disabled':''}>${state.structure==='groups'&&r.stage==='group'?'Weitere Gruppenspiele / Endrunde':'Nächste Runde auslosen'}</button><button class="btn" id="finishTournament" ${state.structure==='groups'&&(r.stage!=='knockout'||!r.matches.some(m=>m.placement==='final'||r.matches.length===1))?'disabled':''}>Turnier beenden und Siegerehrung starten</button></div></div>`:`<div class="row toolbar"><button class="btn dark" id="completeRound" ${r.matches.every(m=>m.winner)?'':'disabled'}>Runde abschließen</button><button class="btn danger" id="cancelRound">Runde abbrechen</button></div>`;
+      html+=state.finished?`<div class="panel"><h3>Siegerehrung</h3><p class="sub">${ceremonyLabel(state.ceremonyStage||0)} · Schritt ${state.ceremonyStage||0} von ${ceremonyParts().max}</p><div class="row toolbar"><button class="btn" data-ceremony="-1" ${(state.ceremonyStage||0)===0?'disabled':''}>← Zurück</button><button class="btn primary" data-ceremony="1" ${(state.ceremonyStage||0)>=ceremonyParts().max?'disabled':''}>Weiter →</button><button class="btn" id="resetCeremony">Siegerehrung zurücksetzen</button><button class="btn danger" id="resumeTournament">Turnier fortsetzen</button></div><p class="hint">Die Platzierungen erscheinen live in der Hallenansicht. Dort funktionieren auch Leertaste, Pfeiltasten und R.</p></div>`:r.complete?`<div class="panel"><h3>Nächste Runde</h3>${timerControls('Next')}<div class="row toolbar"><button class="btn dark" id="nextRound" ${state.structure==='groups'&&r.stage==='knockout'&&r.matches.some(m=>m.placement==='final'||r.matches.length===1)?'disabled':''}>${state.structure==='groups'&&r.stage==='group'?'Weitere Gruppenspiele / Endrunde':'Nächste Runde auslosen'}</button><button class="btn" id="finishTournament" ${state.structure==='groups'&&(r.stage!=='knockout'||!r.matches.some(m=>m.placement==='final'||r.matches.length===1))?'disabled':''}>Turnier beenden und Siegerehrung starten</button></div></div>`:`<div class="row toolbar"><button class="btn dark" id="completeRound" ${r.matches.every(m=>m.winner)?'':'disabled'}>Runde abschließen</button><details class="entry"><summary>Weitere Aktionen</summary><button class="btn danger" id="cancelRound">Runde abbrechen</button></details></div>`;
       $('roundContent').innerHTML=html;
       if(state.finished)$('roundContent').querySelectorAll('[data-score],[data-step],[data-save-match],[data-forfeit]').forEach(el=>el.disabled=true);
       if(r.complete&&!state.finished)updateTimerInputs('Next');refreshTimers();
@@ -207,18 +589,26 @@
     function renderHistory(){$('historyContent').innerHTML=state.rounds.length?state.rounds.map((r,i)=>`<details class="panel" ${i===state.rounds.length-1?'open':''}><summary><strong>Runde ${i+1} · ${r.complete?'abgeschlossen':'offen'}</strong></summary><div style="margin-top:12px">${r.matches.map((m,j)=>`<p><b>Feld ${j+1}:</b> ${esc(sideName(m.a))} – ${esc(sideName(m.b))} · ${m.winner?`${m.forfeit?'Aufgabe, ':''}${esc(sideName(m[m.winner]))} gewinnt${m.sets.length?' ('+m.sets.map(s=>s.join(':')).join(', ')+')':''}${Number.isFinite(m.durationMs)?' · '+clockText(m.durationMs):''}`:'offen'}</p>`).join('')}${r.byes.length?`<p class="muted">Pause: ${r.byes.map(name).map(esc).join(', ')}</p>`:''}</div></details>`).join(''):'<div class="empty">Noch keine Runden.</div>'}
     function saveSettings(){if(state.finished)return false;let n=$('tournamentName').value.trim().replace(/\s+/g,' '),courts=Number($('courts').value),format=$('format').value,scoring=$('scoring').value;if(!n||!Number.isInteger(courts)||courts<1||courts>30){alert('Bitte Turniernamen und 1 bis 30 Felder eingeben.');return false}if(state.rounds.length&&(format!==state.format||scoring!==state.scoring||$('structure').value!==(state.structure||'league'))){alert('Turnierform und Spielmodus sind nach der ersten Auslosung festgelegt.');return false}if(format!==state.format&&state.rounds.length===0)state.teams=[];Object.assign(state,{name:n,courts,format,scoring,structure:$('structure').value});if(state.structure==='groups')ensureGroups();if(save()){render();return true}return false}
     function addPerson(){if(state.finished)return;let n=$('nameInput').value.trim().replace(/\s+/g,' ');if(!n)return;if(state.people.some(p=>p.name.toLocaleLowerCase('de')===n.toLocaleLowerCase('de'))){alert('Dieser Name ist bereits vorhanden.');return}let draftName=$('tournamentName').value,draftCourts=$('courts').value;state.people.push({id:uid(),name:n,active:true});if(save()){$('nameInput').value='';render();$('tournamentName').value=draftName;$('courts').value=draftCourts;$('nameInput').focus()}}
-    function personAction(action,id){if(state.finished)return;let p=person(id);if(!p)return;if(action==='remove'&&!state.rounds.length){state.teams.forEach(t=>t.members=t.members.map(x=>x===id?'':x));state.people=state.people.filter(x=>x.id!==id);if(save())render();return}if(action==='reactivate'){p.active=true;if(save())render();return}if(action==='withdraw'){if(!confirm(`${p.name} ausscheiden lassen? Offene Spiele werden als Aufgabe für die Gegenseite gewertet. Bisherige Ergebnisse bleiben erhalten.`))return;p.active=false;let r=current();if(r&&!r.complete){for(const m of r.matches)if(!m.winner&&[...m.a,...m.b].includes(id)){finishMatchTimer(r,m);m.forfeit=m.a.includes(id)?'a':'b';m.winner=m.forfeit==='a'?'b':'a';m.sets=[]}}if(save())render();return}if(action==='replace'){let n=prompt(`Ersatz für ${p.name}: Name der neuen Person`);if(n===null)return;n=n.trim().replace(/\s+/g,' ');if(!n||state.people.some(x=>x.name.toLocaleLowerCase('de')===n.toLocaleLowerCase('de'))){alert('Bitte einen neuen, eindeutigen Namen eingeben.');return}if(!confirm(`${p.name} durch ${n} ersetzen? Frühere Ergebnisse bleiben bei ${p.name}. Offene Spiele werden als Aufgabe gewertet.`))return;p.active=false;let newcomer={id:uid(),name:n,active:true};state.people.push(newcomer);if(state.structure==='groups'&&state.format==='single')state.groupAssignments[newcomer.id]=state.groupAssignments[id];if(state.format==='fixed'){let t=state.teams.find(t=>t.members.includes(id));if(t)t.members=t.members.map(x=>x===id?newcomer.id:x)}let r=current();if(r&&!r.complete){for(const m of r.matches)if(!m.winner&&[...m.a,...m.b].includes(id)){finishMatchTimer(r,m);m.forfeit=m.a.includes(id)?'a':'b';m.winner=m.forfeit==='a'?'b':'a';m.sets=[]}}if(save())render()}}
-    function saveMatch(index){if(state.finished)return;let r=current(),m=r?.matches[index];if(!m)return;let limit=state.scoring==='short'?1:3,sets=[],gap=false;for(let i=0;i<limit;i++){let a=document.querySelector(`[data-score="${index}:${i}:0"]`).value,b=document.querySelector(`[data-score="${index}:${i}:1"]`).value;if(a===''&&b===''){gap=true;continue}if(a===''||b===''||gap){alert('Bitte beide Punkte eines Satzes und die Sätze ohne Lücke eingeben.');return}sets.push([Number(a),Number(b)])}let winner=scoreWinner(sets,state.scoring);if(!winner){alert(state.scoring==='short'?'Ungültiges Ergebnis: ein Satz bis 11, zwei Punkte Vorsprung; bei 14:14 entscheidet Punkt 15.':'Ungültiges Ergebnis: zwei Gewinnsätze bis 21, zwei Punkte Vorsprung; bei 29:29 entscheidet Punkt 30.');return}if(m.winner&&!confirm('Gespeichertes Ergebnis korrigieren? Die Tabelle wird neu berechnet.'))return;let drafts=[...document.querySelectorAll('[data-score]')].filter(el=>Number(el.dataset.score.split(':')[0])!==index).map(el=>[el.dataset.score,el.value]);finishMatchTimer(r,m);m.sets=sets;m.winner=winner;m.forfeit=null;if(save()){render();for(const [key,value] of drafts){let field=document.querySelector(`[data-score="${key}"]`);if(field)field.value=value}document.querySelectorAll('.match').forEach(syncThird)}}
+    function personAction(action,id){if(state.finished)return;let p=person(id);if(!p)return;if(action==='rename'){
+        const value=prompt('Name bearbeiten',p.name)?.trim().replace(/\s+/g,' ');
+        if(!value || value===p.name)return;
+        if(value.length>80 || state.people.some(x=>x!==p && x.name.toLowerCase()===value.toLowerCase()))return alert('Bitte einen eindeutigen Namen mit höchstens 80 Zeichen eingeben.');
+        p.name=value;
+        if(save())render();
+        return;
+      }
+      if(action==='remove'&&!state.rounds.length){state.teams.forEach(t=>t.members=t.members.map(x=>x===id?'':x));state.people=state.people.filter(x=>x.id!==id);if(save())render();return}if(action==='reactivate'){p.active=true;if(save())render();return}if(action==='withdraw'){if(!confirm(`${p.name} ausscheiden lassen? Offene Spiele werden als Aufgabe für die Gegenseite gewertet. Bisherige Ergebnisse bleiben erhalten.`))return;p.active=false;let r=current();if(r&&!r.complete){for(const m of r.matches)if(!m.winner&&[...m.a,...m.b].includes(id)){finishMatchTimer(r,m);m.forfeit=m.a.includes(id)?'a':'b';m.winner=m.forfeit==='a'?'b':'a';m.sets=[]}}if(save())render();return}if(action==='replace'){let n=prompt(`Ersatz für ${p.name}: Name der neuen Person`);if(n===null)return;n=n.trim().replace(/\s+/g,' ');if(!n||state.people.some(x=>x.name.toLocaleLowerCase('de')===n.toLocaleLowerCase('de'))){alert('Bitte einen neuen, eindeutigen Namen eingeben.');return}if(!confirm(`${p.name} durch ${n} ersetzen? Frühere Ergebnisse bleiben bei ${p.name}. Offene Spiele werden als Aufgabe gewertet.`))return;p.active=false;let newcomer={id:uid(),name:n,active:true};state.people.push(newcomer);if(state.structure==='groups'&&state.format==='single')state.groupAssignments[newcomer.id]=state.groupAssignments[id];if(state.format==='fixed'){let t=state.teams.find(t=>t.members.includes(id));if(t)t.members=t.members.map(x=>x===id?newcomer.id:x)}let r=current();if(r&&!r.complete){for(const m of r.matches)if(!m.winner&&[...m.a,...m.b].includes(id)){finishMatchTimer(r,m);m.forfeit=m.a.includes(id)?'a':'b';m.winner=m.forfeit==='a'?'b':'a';m.sets=[]}}if(save())render()}}
+    function saveMatch(index){if(state.finished)return;let r=current(),m=r?.matches[index];if(!m)return;let limit=state.scoring==='short'?1:3,sets=[],gap=false;for(let i=0;i<limit;i++){let a=document.querySelector(`[data-score="${index}:${i}:0"]`).value,b=document.querySelector(`[data-score="${index}:${i}:1"]`).value;if(a===''&&b===''){gap=true;continue}if(a===''||b===''||gap){alert('Bitte beide Punkte eines Satzes und die Sätze ohne Lücke eingeben.');return}sets.push([Number(a),Number(b)])}let winner=scoreWinner(sets,state.scoring);if(!winner){alert(state.scoring==='short'?'Ungültiges Ergebnis: ein Satz bis 11, zwei Punkte Vorsprung; bei 14:14 entscheidet Punkt 15.':'Ungültiges Ergebnis: zwei Gewinnsätze bis 21, zwei Punkte Vorsprung; bei 29:29 entscheidet Punkt 30.');return}if(m.winner&&!confirm('Gespeichertes Ergebnis korrigieren? Die Tabelle wird neu berechnet.'))return;let drafts=[...document.querySelectorAll('[data-score]')].filter(el=>Number(el.dataset.score.split(':')[0])!==index).map(el=>[el.dataset.score,el.value]);const previous={...m};scoreDrafts.delete(m.id);finishMatchTimer(r,m);m.sets=sets;m.winner=winner;m.forfeit=null;if(save()){render();for(const [key,value] of drafts){let field=document.querySelector(`[data-score="${key}"]`);if(field)field.value=value}document.querySelectorAll('.match').forEach(syncThird);if(!r.complete)savedScore(r,index,previous);return true}}
     function forfeit(index){if(state.finished)return;let r=current(),m=r?.matches[index];if(!m||m.winner)return;let side=prompt(`Aufgabe auf Feld ${index+1}: Welche Seite gibt auf? A = ${sideName(m.a)}, B = ${sideName(m.b)}. Bitte A oder B eingeben.`);if(!side)return;side=side.trim().toLowerCase();if(!['a','b'].includes(side)){alert('Bitte A oder B eingeben.');return}finishMatchTimer(r,m);m.forfeit=side;m.winner=side==='a'?'b':'a';m.sets=[];if(save())render()}
-    function loadDemo(){if(!confirm('Demo-Turnier mit 30 Spielern laden? Der aktuelle Turnierstand auf diesem Gerät wird ersetzt. Bei Bedarf vorher ein Backup sichern.'))return;let names=['Alex Berger','Amir Yilmaz','Anna Fischer','Ben Hoffmann','Carla Neumann','David Weber','Elena Krüger','Emil Braun','Fatima Özdemir','Finn Richter','Hanna Schulte','Ida Vogel','Jonas Becker','Julia Hartmann','Karim Said','Lara Meier','Leon Wagner','Lina Peters','Lukas König','Maja Wolf','Mia Schneider','Nico Brandt','Nora Klein','Oskar Roth','Paul Seidel','Samira Ali','Sophie Lang','Theo Müller','Tina Busch','Yara Demir'];state=blank();state.name='Demo · Blitzturnier mit 30 Spielern';state.courts=6;state.structure='groups';state.format='single';state.scoring='short';state.thirdPlace=true;state.people=names.map(name=>({id:uid(),name,active:true}));ensureGroups();setupOpenStep='groupsPanel';if(save()){render();show('setupView')}}
+    function loadDemo(){if(!confirm('Demo-Turnier mit 30 Spielern laden? Der aktuelle Turnierstand auf diesem Gerät wird ersetzt. Bei Bedarf vorher ein Backup sichern.'))return;let names=['Alex Berger','Amir Yilmaz','Anna Fischer','Ben Hoffmann','Carla Neumann','David Weber','Elena Krüger','Emil Braun','Fatima Özdemir','Finn Richter','Hanna Schulte','Ida Vogel','Jonas Becker','Julia Hartmann','Karim Said','Lara Meier','Leon Wagner','Lina Peters','Lukas König','Maja Wolf','Mia Schneider','Nico Brandt','Nora Klein','Oskar Roth','Paul Seidel','Samira Ali','Sophie Lang','Theo Müller','Tina Busch','Yara Demir'];state=blank();$('findPerson').value='';$('bulkNames').value='';$('listResult').textContent='';state.name='Demo · Blitzturnier mit 30 Spielern';state.courts=6;state.structure='groups';state.format='single';state.scoring='short';state.thirdPlace=true;state.people=names.map(name=>({id:uid(),name,active:true}));ensureGroups();setupOpenStep='groupsPanel';if(save()){render();show('setupView')}}
     function exportBackup(){let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='blitzturnier-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
     async function importBackup(file){if(!file)return;try{if(file.size>5_000_000)throw Error('Datei zu groß');let data=JSON.parse(await file.text());if(!valid(data)||!validTiming(data)||!validGroups(data)||!validCeremony(data))throw Error('Ungültiger Turnierstand');if(!confirm(`Backup „${data.name||'Blitzturnier'}“ importieren und den aktuellen Stand auf diesem Gerät ersetzen?`))return;state=data;setupOpenStep=data.rounds.length?'startStep':data.name.trim()?'peopleStep':'rulesStep';if(save()){render();show('roundView')}}catch(e){alert('Import fehlgeschlagen: '+e.message)}finally{$('backupFile').value=''}}
     document.querySelectorAll('.setup-step .step-heading').forEach(heading=>{heading.addEventListener('click',()=>openSetupStep(heading.parentElement.id));heading.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openSetupStep(heading.parentElement.id)}})});
-    document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.timer){let [scope,index,action]=b.dataset.timer.split(':');controlTimer(scope,Number(index),action);return}if(b.dataset.step){let [match,set,side,delta]=b.dataset.step.split(':').map(Number),field=document.querySelector(`[data-score="${match}:${set}:${side}"]`),max=state.scoring==='short'?15:30;field.value=Math.max(0,Math.min(max,(field.value===''?delta>0?0:1:Number(field.value))+delta));syncThird(field.closest('.match'));return}if(b.dataset.view){show(b.dataset.view);return}if(b.dataset.personAction){personAction(b.dataset.personAction,b.dataset.id);return}if(b.dataset.removeTeam){state.teams=state.teams.filter(t=>t.id!==b.dataset.removeTeam);if(save())render();return}if(b.dataset.saveMatch!==undefined){saveMatch(Number(b.dataset.saveMatch));return}if(b.dataset.forfeit!==undefined){forfeit(Number(b.dataset.forfeit));return}switch(b.id){case 'saveSettings':if(saveSettings())advanceSetupStep('peopleStep');break;case 'nextPeopleStep':if(enoughPeople())advanceSetupStep(needsTeams()?'teamsPanel':needsGroups()?'groupsPanel':'startStep');break;case 'nextTeamsStep':if(teamsReady())advanceSetupStep(needsGroups()?'groupsPanel':'startStep');break;case 'nextGroupsStep':if(groupsReady())advanceSetupStep('startStep');break;case 'addPerson':addPerson();break;case 'addTeam':state.teams.push({id:uid(),members:['','']});if(save())render();break;case 'startRound':if(state.rounds.length){show('roundView');break}if(saveSettings()&&!readiness())draw();break;case 'completeRound':{let r=current();if(!r||r.matches.some(m=>!m.winner))return;r.complete=true;if(r.timerMode==='round'&&Number.isFinite(r.startedAt)){r.endedAt=Date.now();if(Number.isFinite(r.pausedAt)){r.pausedMs=(r.pausedMs||0)+Math.max(0,r.endedAt-r.pausedAt);delete r.pausedAt}}if(save())render();break}case 'cancelRound':if(confirm('Die aktuelle Runde mit allen Ergebnissen endgültig abbrechen?')){state.rounds.pop();if(state.structure==='groups'&&!state.rounds.some(x=>x.stage==='knockout'))state.phase='group';if(save())render()}break;case 'nextRound':draw();break;case 'exportBackup':exportBackup();break;case 'importBackup':$('backupFile').click();break;case 'loadDemo':loadDemo();break;case 'reset':if(confirm('Gesamten Blitzturnier-Stand auf diesem Gerät löschen?')){state=blank();setupOpenStep='rulesStep';if(save()){render();show('setupView')}}break;case 'printRanking':window.print();break}});
+    document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.timer){const reopen=selectedCourt;let [scope,index,action]=b.dataset.timer.split(':');controlTimer(scope,Number(index),action);if(reopen!==null && !sheet.open)editCourt(reopen);return}if(b.dataset.step){let [match,set,side,delta]=b.dataset.step.split(':').map(Number),field=document.querySelector(`[data-score="${match}:${set}:${side}"]`),max=state.scoring==='short'?15:30;field.value=Math.max(0,Math.min(max,(field.value===''?delta>0?0:1:Number(field.value))+delta));syncThird(field.closest('.match'));rememberScore(field);return}if(b.dataset.view){show(b.dataset.view);return}if(b.dataset.personAction){personAction(b.dataset.personAction,b.dataset.id);return}if(b.dataset.removeTeam){state.teams=state.teams.filter(t=>t.id!==b.dataset.removeTeam);if(save())render();return}if(b.dataset.saveMatch!==undefined){saveMatch(Number(b.dataset.saveMatch));return}if(b.dataset.forfeit!==undefined){forfeit(Number(b.dataset.forfeit));return}switch(b.id){case 'saveSettings':if(saveSettings())advanceSetupStep('peopleStep');break;case 'nextPeopleStep':if(enoughPeople())advanceSetupStep(needsTeams()?'teamsPanel':needsGroups()?'groupsPanel':'startStep');break;case 'nextTeamsStep':if(teamsReady())advanceSetupStep(needsGroups()?'groupsPanel':'startStep');break;case 'nextGroupsStep':if(groupsReady())advanceSetupStep('startStep');break;case 'addPerson':addPerson();break;case 'addTeam':state.teams.push({id:uid(),members:['','']});if(save())render();break;case 'startRound':if(state.rounds.length){show('roundView');break}if(saveSettings()&&!readiness())draw();break;case 'completeRound':{let r=current();if(!r||r.matches.some(m=>!m.winner))return;r.complete=true;if(r.timerMode==='round'&&Number.isFinite(r.startedAt)){r.endedAt=Date.now();if(Number.isFinite(r.pausedAt)){r.pausedMs=(r.pausedMs||0)+Math.max(0,r.endedAt-r.pausedAt);delete r.pausedAt}}if(save())render();break}case 'cancelRound':if(confirm('Die aktuelle Runde mit allen Ergebnissen endgültig abbrechen?')){state.rounds.pop();if(state.structure==='groups'&&!state.rounds.some(x=>x.stage==='knockout'))state.phase='group';if(save())render()}break;case 'nextRound':draw();break;case 'exportBackup':exportBackup();break;case 'importBackup':$('backupFile').click();break;case 'loadDemo':loadDemo();break;case 'reset':if(confirm('Gesamten Blitzturnier-Stand auf diesem Gerät löschen?')){state=blank();$('findPerson').value='';$('bulkNames').value='';$('listResult').textContent='';setupOpenStep='rulesStep';if(save()){render();show('setupView')}}break;case 'printRanking':window.print();break}});
     document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.ceremony){changeCeremony(Number(b.dataset.ceremony));return}if(b.id==='finishTournament')finishTournament();if(b.id==='resumeTournament')resumeTournament();if(b.id==='resetCeremony')changeCeremony(-(state.ceremonyStage||0))});
     document.addEventListener('keydown',e=>{if(!hallMode||!state.finished||e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.('input,textarea,select'))return;if(e.key===' '||e.key==='ArrowRight'){e.preventDefault();changeCeremony(1)}else if(e.key==='ArrowLeft'){e.preventDefault();changeCeremony(-1)}else if(e.key.toLowerCase()==='r'){e.preventDefault();changeCeremony(-(state.ceremonyStage||0))}});
-    document.addEventListener('input',e=>{if(e.target.matches('[data-score]'))syncThird(e.target.closest('.match'))});
-    document.addEventListener('change',e=>{let t=e.target;if(t.matches('[data-team]')){let team=state.teams.find(x=>x.id===t.dataset.team);if(team){team.members[Number(t.dataset.slot)]=t.value;if(save())render()}}if(t.id==='backupFile')importBackup(t.files[0]);if(t.id==='thirdPlace'&&!state.rounds.length){state.thirdPlace=t.checked;if(save())render()}if(t.id==='groupCount'&&!state.rounds.length){let n=groupUnits().length,count=Number(t.value);if(!Number.isInteger(count)||count<2||count>Math.min(16,Math.floor(n/2))){alert('Bitte 2 bis '+Math.min(16,Math.floor(n/2))+' Gruppen wählen, mindestens zwei Teilnehmer je Gruppe.');render();return}state.groupCount=count;state.groupAssignments={};ensureGroups();if(save())render()}if(t.dataset.groupUnit&&!state.rounds.length){state.groupAssignments[t.dataset.groupUnit]=Number(t.value);if(save())render()}if((t.id==='format'||t.id==='scoring'||t.id==='structure')&&!state.rounds.length){let draftName=$('tournamentName').value,draftCourts=$('courts').value;if(t.id==='format'){state.format=t.value;state.teams=[];state.groupCount=0;state.groupAssignments={};if(!['single','fixed'].includes(t.value))state.structure='league'}else if(t.id==='structure'){state.structure=t.value;state.groupCount=0;state.groupAssignments={}}else state.scoring=t.value;if(save()){render();$('tournamentName').value=draftName;$('courts').value=draftCourts}}});
+    document.addEventListener('input',e=>{if(e.target.matches('[data-score]')){syncThird(e.target.closest('.match'));rememberScore(e.target)}});
+    document.addEventListener('change',e=>{let t=e.target;if(t.matches('[data-team]')){let team=state.teams.find(x=>x.id===t.dataset.team);if(team){team.members[Number(t.dataset.slot)]=t.value;if(save())render()}}if(t.id==='backupFile')importBackup(t.files[0]);if(t.id==='thirdPlace'&&!state.rounds.length){state.thirdPlace=t.checked;if(save())render()}if(t.id==='groupCount'&&!state.rounds.length){let n=groupUnits().length,count=Number(t.value);if(!Number.isInteger(count)||count<2||count>Math.min(16,Math.floor(n/2))){alert('Bitte 2 bis '+Math.min(16,Math.floor(n/2))+' Gruppen wählen, mindestens zwei Teilnehmer je Gruppe.');render();return}state.groupCount=count;state.autoGroups=false;state.groupAssignments={};ensureGroups();if(save())render()}if(t.dataset.groupUnit&&!state.rounds.length){state.autoGroups=false;state.groupAssignments[t.dataset.groupUnit]=Number(t.value);if(save())render()}if((t.id==='format'||t.id==='scoring'||t.id==='structure')&&!state.rounds.length){let draftName=$('tournamentName').value,draftCourts=$('courts').value;if(t.id==='format'){state.format=t.value;state.teams=[];state.groupCount=0;state.autoGroups=true;state.groupAssignments={};if(!['single','fixed'].includes(t.value))state.structure='league'}else if(t.id==='structure'){state.structure=t.value;state.groupCount=0;state.autoGroups=true;state.groupAssignments={}}else state.scoring=t.value;if(save()){render();$('tournamentName').value=draftName;$('courts').value=draftCourts}}});
     document.addEventListener('change',e=>{let t=e.target,match=t.id.match(/^(timerMode|limitEnabled|limitMinutes)(Setup|Next)$/);if(!match)return;let suffix=match[2];updateTimerInputs(suffix);state.timerMode=$('timerMode'+suffix).value;state.timerLimitEnabled=$('limitEnabled'+suffix).checked;let minutes=Number($('limitMinutes'+suffix).value);if(Number.isFinite(minutes)&&minutes>=1&&minutes<=120)state.timerMinutes=minutes;save()});
     $('openHall').addEventListener('click',()=>{let url=new URL(location.href);url.searchParams.set('halle','1');if(!window.open(url.href,'_blank'))alert('Der Browser hat den neuen Tab blockiert. Bitte Pop-ups für diese Datei erlauben.')});
     $('hallTableToggle').addEventListener('change',e=>{state.hallTable=e.target.checked;if(save())render()});
@@ -230,6 +620,7 @@
     if(hallMode){document.body.classList.add('hall-mode');document.title='Hallenansicht · '+(state.name||'Blitzturnier');setInterval(syncFromStorage,1000);setInterval(()=>{if(state.hallTable!==false&&((state.structure==='groups'&&current()?.stage==='group'&&state.groupCount>2)||stats().length>8)){hallPage++;renderHall()}},12000)}
     setInterval(refreshTimers,1000);
     render();
+    if(!hallMode && phone.matches && current() && !state.finished)show('roundView');
   })();
   </script>
 </body>
