@@ -104,10 +104,23 @@ body:has(#scoreSheet[open]){overflow:hidden}
  #roundContent:has(.remotePanel)>:not(.remotePanel){display:none}
  #tourProgress:not(:empty){padding:10px 0;color:var(--lime)}
 }
+    .hero-title{display:flex;align-items:center;gap:clamp(10px,1.3vw,18px)}
+    .hero-title h1{min-width:0}
+    .hero-shuttle{width:clamp(42px,5.6vw,72px);height:auto;flex:none;color:var(--lime)}
+    @media(max-width:720px){.hero-shuttle{width:29px}}
 </style>
 </head>
 <body>
-  <header class="hero"><small>Badminton · Turnierleitung</small><h1>Blitzturnier</h1><div id="phoneMeta" class="phone-only"></div><p>Aufstellen, spielen, Ergebnisse eintragen – die Tabelle rechnet mit.</p><div class="save" id="saveStatus"></div></header>
+  <header class="hero"><small>Badminton · Turnierleitung</small><div class="hero-title">
+    <svg class="hero-shuttle" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+      <g transform="rotate(39 32 32)" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M22 40 10 10Q15 3 21 8Q26 2 32 7Q38 2 43 8Q49 3 54 10L42 40Z" fill="currentColor" fill-opacity=".12"/>
+        <path d="M21 8 27 40M32 7V40M43 8 37 40M15 22Q32 17 49 22M19 32Q32 29 45 32"/>
+        <path d="M21 45H43V49A11 11 0 0 1 21 49Z" fill="currentColor" stroke="none"/>
+      </g>
+    </svg>
+    <h1>Blitzturnier</h1>
+  </div><div id="phoneMeta" class="phone-only"></div><p>Aufstellen, spielen, Ergebnisse eintragen – die Tabelle rechnet mit.</p><div class="save" id="saveStatus"></div></header>
   <main class="wrap">
     <nav class="nav" aria-label="Bereiche"><button type="button" data-view="setupView" class="active">Vorbereitung</button><button type="button" data-view="roundView">Spielrunde</button><button type="button" data-view="rankingView">Tabelle</button><button type="button" data-view="historyView">Verlauf</button></nav>
     <section class="view active" id="setupView">
