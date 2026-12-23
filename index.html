@@ -108,6 +108,18 @@ body:has(#scoreSheet[open]){overflow:hidden}
     .hero-title h1{min-width:0}
     .hero-shuttle{width:clamp(42px,5.6vw,72px);height:auto;flex:none;color:var(--lime)}
     @media(max-width:720px){.hero-shuttle{width:29px}}
+    .round-picker{display:grid;grid-template-columns:46px minmax(0,1fr) 46px;gap:8px;margin:12px 0}
+    .round-picker button{font-size:1.55rem;padding:0}
+    .round-picker select{font-weight:800;text-align:center}
+    .past-game{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;width:100%;padding:14px 0;border:0;border-bottom:1px solid var(--line-dark);color:inherit;background:transparent;text-align:left}
+    .past-game strong,.past-game small{display:block;overflow-wrap:anywhere}
+    .past-game>span:first-child{flex:1 1 230px;min-width:0}
+    .past-game small{color:var(--muted-light);margin-top:5px}
+    .past-game b{color:var(--lime)}
+    .past-game .btn{display:flex;align-items:center;font-size:.86rem}
+    #historyContent summary{cursor:pointer}
+    #historyContent summary small{display:block;color:var(--muted-light);margin-top:5px}
+    @media(max-width:540px){.past-game .btn{width:100%;justify-content:center}}
 </style>
 </head>
 <body>
@@ -138,7 +150,16 @@ body:has(#scoreSheet[open]){overflow:hidden}
       <section class="panel setup-step collapsed" id="startStep"><div class="step-heading" role="button" tabindex="0" aria-expanded="false"><span class="step-number" id="startNumber">3</span><div><h3>Turnier starten</h3><p>Angaben prüfen, Timer wählen und erste Runde auslosen</p></div><span class="step-status" id="startStatus"></span><span class="step-action">Öffnen</span></div><p id="startHint" class="sub"></p><div class="timer-settings"><div class="field"><label for="timerModeSetup">Zeitmessung für Runde 1</label><select id="timerModeSetup"><option value="none">Ohne Timer</option><option value="round">Gemeinsamer Rundentimer</option><option value="field">Timer je Feld</option></select></div><div class="field"><label for="limitMinutesSetup">Optionales Rundenlimit</label><div class="limit-field"><input id="limitEnabledSetup" type="checkbox" aria-label="Rundenlimit aktivieren"><input id="limitMinutesSetup" type="number" min="1" max="120" step="0.5" inputmode="decimal" value="8" aria-label="Rundenlimit in Minuten"><span>Min.</span></div></div></div><p class="hint">Ein Zeitlimit gilt nur für den Rundentimer. Bei Ablauf bleiben Ergebnisse manuell erfassbar.</p><div class="row toolbar"><button class="btn dark" id="startRound" type="button">Runde 1 auslosen</button></div></section></div>
       <details class="panel data-tools"><summary><strong>Daten &amp; Sicherung</strong></summary><p class="hint">Der Stand wird auf diesem Gerät im Browser gespeichert. Für ein anderes Gerät ein Backup exportieren und dort importieren.</p><div class="row toolbar"><button class="btn" id="exportBackup" type="button">Backup sichern</button><button class="btn" id="importBackup" type="button">Backup importieren</button><input id="backupFile" class="hidden" type="file" accept=".json,application/json"><button class="btn" id="loadDemo" type="button">Demo mit 30 Spielern laden</button><button class="btn danger" id="reset" type="button">Turnierstand löschen</button></div><p class="hint">Die Demo ersetzt den aktuellen Turnierstand nach Bestätigung. Vorher bei Bedarf ein Backup sichern.</p></details>
     </section>
-    <section class="view" id="roundView"><h2>Spielrunde</h2><p class="sub" id="roundIntro"></p><div class="panel no-print"><div class="row"><button class="btn dark" id="openHall" type="button">Hallenansicht öffnen ↗</button><label class="check"><input type="checkbox" id="hallTableToggle"> Tabelle in der Hallenansicht zeigen</label></div><p class="hint">Spielplan und Tabelle erscheinen gemeinsam im zweiten Tab. Der Schalter wirkt sofort.</p></div><p class="hint" id="tourProgress"></p><div id="roundContent"></div></section>
+    <section class="view" id="roundView"><h2>Spielrunde</h2><p class="sub" id="roundIntro"></p><div class="panel no-print"><div class="row"><button class="btn dark" id="openHall" type="button">Hallenansicht öffnen ↗</button><label class="check"><input type="checkbox" id="hallTableToggle"> Tabelle in der Hallenansicht zeigen</label></div><p class="hint">Spielplan und Tabelle erscheinen gemeinsam im zweiten Tab. Der Schalter wirkt sofort.</p></div><p class="hint" id="tourProgress"></p><div id="roundNav" hidden>
+        <div class="round-picker">
+          <button class="btn" id="prevRound" aria-label="Vorherige Runde">‹</button>
+          <select id="roundChoice" aria-label="Runde auswählen"></select>
+          <button class="btn" id="forwardRound" aria-label="Spätere Runde">›</button>
+        </div>
+        <button class="btn primary" id="returnRound" hidden>Zur aktuellen Runde</button>
+      </div>
+      <div id="previousGames" hidden></div>
+      <div id="roundContent"></div></section>
     <section class="view" id="rankingView"><h2>Tabelle</h2><p class="sub">Siege, Satzdifferenz und Punktdifferenz bestimmen die Reihenfolge. Pausen zählen nicht als Sieg.</p><section class="phone-only panel" id="compactRanks"><select id="rankFilter" aria-label="Tabelle wählen"></select><div id="rankRows"></div></section><div class="panel" id="rankingContent"></div><div class="row toolbar"><button class="btn" id="printRanking" type="button">Drucken / PDF</button></div></section>
     <section class="view" id="historyView"><h2>Turnierverlauf</h2><p class="sub">Öffne eine Runde, um Ergebnisse zu prüfen oder zu korrigieren. Nach Turnierende ist das über „Turnier fortsetzen“ möglich.</p><div id="historyContent"></div></section>
     <section class="view" id="moreView"><h2>Mehr</h2></section>
@@ -170,7 +191,7 @@ body:has(#scoreSheet[open]){overflow:hidden}
     function pair(a,b){return [a,b].sort().join('|')}
     function allMatches(){return state.rounds.flatMap(r=>r.matches)}
     function current(){return state.rounds.at(-1)}
-    function show(v){view=v;mobileAction();document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id===v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v));window.scrollTo({top:0,behavior:'smooth'})}
+    function show(v){view=v;if(v!=='roundView' && reviewedRound)selectRound(state.rounds.length-1);mobileAction();document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id===v));document.querySelectorAll('[data-view]').forEach(e=>e.classList.toggle('active',e.dataset.view===v));window.scrollTo({top:0,behavior:'smooth'})}
     function groupUnits(){return state.format==='fixed'?state.teams.filter(t=>t.members.length===2&&t.members.every(id=>person(id)?.active)).map(t=>({id:t.id,label:sideName(t.members)})):active().map(p=>({id:p.id,label:p.name}))}
     function recommendedGroups(n){if(n<4)return 0;let options=[];for(let count=2;count<=Math.min(16,Math.floor(n/2));count++){let min=Math.floor(n/count),max=Math.ceil(n/count),score=(min<3?10:0)+Math.abs(n/count-3.5)+(max-min)*.1;options.push({count,score})}return options.sort((a,b)=>a.score-b.score||a.count-b.count)[0].count}
     function ensureGroups(){let units=groupUnits(),n=units.length,suggested=recommendedGroups(n);if(!suggested)return;
@@ -232,8 +253,10 @@ body:has(#scoreSheet[open]){overflow:hidden}
       }
       scoreDrafts.delete(match.id);
       render();
-      const button=document.querySelector('[data-history-score="'+roundIndex+':'+index+'"]');
-      button.closest('details').open=true;
+      const container=view==='roundView'?$('previousGames'):$('historyContent');
+      const button=container.querySelector('[data-history-score="'+roundIndex+':'+index+'"]');
+      const details=button.closest('details');
+      if(details)details.open=true;
       button.focus();
       button.insertAdjacentHTML('afterend',' <span class="hint" role="status">✓ Ergebnis korrigiert</span>');
     }
@@ -295,7 +318,7 @@ body:has(#scoreSheet[open]){overflow:hidden}
           offer(r?'Zur Spielrunde':'Turnier starten',$('startRound'));
         return;
       }
-      if(view!=='roundView' || !r || state.finished) return;
+      if(view!=='roundView' || !r || state.finished || reviewedRound) return;
       if(r.complete){
         const leagueDone = !needsGroups() && (state.format==='single' && !pairingsSingle().length ||
           state.format==='fixed' && !pairingsFixed().length);
@@ -323,7 +346,7 @@ body:has(#scoreSheet[open]){overflow:hidden}
         $('roundContent').before(hallTools);
       }
       document.querySelector('.hero h1').textContent=phone.matches && state.name?state.name:'Blitzturnier';
-      $('phoneMeta').textContent=[current()?'Runde '+state.rounds.length:'Vorbereitung',active().length+' aktiv',state.courts+(state.courts===1?' Feld':' Felder')].join(' · ');
+      $('phoneMeta').textContent=[current()?'Aktuell: Runde '+state.rounds.length:'Vorbereitung',active().length+' aktiv',state.courts+(state.courts===1?' Feld':' Felder')].join(' · ');
       mobileAction();
     }
 
@@ -531,7 +554,7 @@ body:has(#scoreSheet[open]){overflow:hidden}
         $('roundContent').prepend(next.parentElement.parentElement);
       }
     }
-    function render(){if(hallMode){renderHall();return}closeScore();renderSetup();renderSetupSteps();renderRound();enhanceRound();mobileLayout();renderRanking();mobileRanks();renderHistory();$('hallTableToggle').checked=state.hallTable!==false;$('hallTableToggle').disabled=!!state.finished;$('saveStatus').textContent=state.savedAt?'✓ Lokal gespeichert · '+new Intl.DateTimeFormat('de-DE',{hour:'2-digit',minute:'2-digit'}).format(state.savedAt):'Noch kein Turnierstand gespeichert'}
+    function render(){if(hallMode){renderHall();return}closeScore();renderSetup();renderSetupSteps();renderRound();enhanceRound();renderRoundChoice();mobileLayout();renderRanking();mobileRanks();renderHistory();$('hallTableToggle').checked=state.hallTable!==false;$('hallTableToggle').disabled=!!state.finished;$('saveStatus').textContent=state.savedAt?'✓ Lokal gespeichert · '+new Intl.DateTimeFormat('de-DE',{hour:'2-digit',minute:'2-digit'}).format(state.savedAt):'Noch kein Turnierstand gespeichert'}
     function renderSetup(){
       $('tournamentName').value=state.name;$('courts').value=state.courts;$('format').value=state.format;$('structure').value=state.structure||'league';$('scoring').value=state.scoring;
       $('format').disabled=!!state.rounds.length;$('structure').disabled=!!state.rounds.length;$('scoring').disabled=!!state.rounds.length;
@@ -657,7 +680,65 @@ body:has(#scoreSheet[open]){overflow:hidden}
       if(state.structure==='groups'&&r?.stage==='group'){$('hallRanking').innerHTML=Array.from({length:Math.min(2,state.groupCount-hallPage*2)},(_,i)=>{let g=hallPage*2+i;return `<h3>${groupLabel(g)}</h3><div class="hall-rank-row hall-rank-head"><span>Pl.</span><strong>Name</strong><span>Sp.</span><span>Siege</span><span>Punkte</span></div>`+groupStats(g).map((x,j)=>`<div class="hall-rank-row"><span>${j+1}.</span><strong>${esc(x.label)}</strong><span>${x.played}</span><span>${x.wins}</span><span>${x.pointsFor}:${x.pointsAgainst}</span></div>`).join('')}).join('')}
       $('hallPage').textContent=showTable&&pages>1?`Seite ${hallPage+1} von ${pages} · wechselt automatisch`:'';refreshTimers();
     }
-    function renderHistory(){$('historyContent').innerHTML=state.rounds.length?state.rounds.map((r,i)=>`<details class="panel" ${i===state.rounds.length-1?'open':''}><summary><strong>Runde ${i+1} · ${r.complete?'abgeschlossen':'offen'}</strong></summary><div style="margin-top:12px">${r.matches.map((m,j)=>`<p><b>Feld ${j+1}:</b> ${esc(sideName(m.a))} – ${esc(sideName(m.b))} · ${m.winner?`${m.forfeit?'Aufgabe, ':''}${esc(sideName(m[m.winner]))} gewinnt${m.sets.length?' ('+m.sets.map(s=>s.join(':')).join(', ')+')':''}${Number.isFinite(m.durationMs)?' · '+clockText(m.durationMs):''}`:'offen'} ${m.winner&&!state.finished?`<button class="btn" data-history-score="${i}:${j}">Ergebnis korrigieren</button>`:''}</p>`).join('')}${r.byes.length?`<p class="muted">Pause: ${r.byes.map(name).map(esc).join(', ')}</p>`:''}</div></details>`).join(''):'<div class="empty">Noch keine Runden.</div>'}
+    // Die Auswahl gehört nur zur Leitungsansicht. Timer und Halle folgen current().
+    let reviewedRound=null;
+    function roundResults(round,index){
+      const games=round.matches.map((match,field)=>{
+        const score=match.sets.map(set=>set.join(':')).join(' · ');
+        const result=match.winner
+          ? (match.forfeit?'Aufgabe · ':'')+esc(sideName(match[match.winner]))+' gewinnt'
+          : 'Offen';
+        const duration=Number.isFinite(match.durationMs)?' · '+clockText(match.durationMs):'';
+        const content=`<span><b>Feld ${field+1} · ${score || (match.forfeit?'Aufgabe':'offen')}</b>
+          <strong>${esc(sideName(match.a))} – ${esc(sideName(match.b))}</strong>
+          <small>${result}${duration}</small></span>`;
+        if(!match.winner || state.finished)return `<div class="past-game">${content}</div>`;
+        return `<button class="past-game" data-history-score="${index}:${field}">${content}
+          <span class="btn">✎ Ergebnis korrigieren</span></button>`;
+      });
+      if(round.byes.length)games.push(`<p class="muted">Pause: ${round.byes.map(name).map(esc).join(', ')}</p>`);
+      return games.join('');
+    }
+    function renderHistory(){
+      const box=$('historyContent');
+      const expanded=new Set([...box.querySelectorAll('details[open]')].map(el=>el.dataset.round));
+      box.innerHTML=state.rounds.map((round,i)=>{
+        const open=expanded.has(String(i)) || round===current();
+        const hint=state.finished?'Ergebnisse ansehen':round.matches.some(m=>m.winner)?'Öffnen zum Korrigieren':'Ergebnisse ansehen';
+        return `<details class="panel" data-round="${i}" ${open?'open':''}>
+          <summary><strong>Runde ${i+1} · ${round.complete?'abgeschlossen':'offen'}</strong>
+          <small>${hint}</small></summary>${roundResults(round,i)}</details>`;
+      }).join('') || '<div class="empty">Noch keine Runden.</div>';
+    }
+    function renderRoundChoice(){
+      const rounds=state.rounds;
+      const last=rounds.length-1;
+      if(state.finished || !rounds.includes(reviewedRound))reviewedRound=null;
+      const index=reviewedRound?rounds.indexOf(reviewedRound):last;
+      $('roundNav').hidden=last<1 || state.finished;
+      $('roundChoice').innerHTML=rounds.map((round,i)=>
+        `<option value="${i}">Runde ${i+1} von ${rounds.length}${i===last?' · aktuell':''}</option>`).join('');
+      $('roundChoice').value=String(index);
+      $('prevRound').disabled=index<=0;
+      $('forwardRound').disabled=index>=last;
+      $('returnRound').hidden=!reviewedRound;
+      $('roundContent').hidden=!!reviewedRound;
+      $('roundIntro').hidden=!!reviewedRound;
+      const box=$('previousGames');
+      box.hidden=!reviewedRound;
+      box.innerHTML=reviewedRound?`<div class="round-title"><h3>Runde ${index+1} · abgeschlossen</h3>
+        <small>${reviewedRound.matches.length} von ${reviewedRound.matches.length} Spielen beendet</small></div>
+        <div class="panel">${roundResults(reviewedRound,index)}</div>`:'';
+    }
+    function selectRound(index){
+      reviewedRound=state.rounds[index]===current()?null:state.rounds[index];
+      renderRoundChoice();
+      mobileAction();
+    }
+    $('prevRound').onclick=()=>selectRound($('roundChoice').selectedIndex-1);
+    $('forwardRound').onclick=()=>selectRound($('roundChoice').selectedIndex+1);
+    $('roundChoice').onchange=e=>selectRound(Number(e.target.value));
+    $('returnRound').onclick=()=>selectRound(state.rounds.length-1);
     function saveSettings(){if(state.finished)return false;let n=$('tournamentName').value.trim().replace(/\s+/g,' '),courts=Number($('courts').value),format=$('format').value,scoring=$('scoring').value;if(!n||!Number.isInteger(courts)||courts<1||courts>30){alert('Bitte Turniernamen und 1 bis 30 Felder eingeben.');return false}if(state.rounds.length&&(format!==state.format||scoring!==state.scoring||$('structure').value!==(state.structure||'league'))){alert('Turnierform und Spielmodus sind nach der ersten Auslosung festgelegt.');return false}if(format!==state.format&&state.rounds.length===0)state.teams=[];Object.assign(state,{name:n,courts,format,scoring,structure:$('structure').value});if(state.structure==='groups')ensureGroups();if(save()){render();return true}return false}
     function addPerson(){if(state.finished)return;let n=$('nameInput').value.trim().replace(/\s+/g,' ');if(!n)return;if(state.people.some(p=>p.name.toLocaleLowerCase('de')===n.toLocaleLowerCase('de'))){alert('Dieser Name ist bereits vorhanden.');return}let draftName=$('tournamentName').value,draftCourts=$('courts').value;state.people.push({id:uid(),name:n,active:true});if(save()){$('nameInput').value='';render();$('tournamentName').value=draftName;$('courts').value=draftCourts;$('nameInput').focus()}}
     function personAction(action,id){if(state.finished)return;let p=person(id);if(!p)return;if(action==='rename'){
